@@ -1,6 +1,6 @@
 # Data Penelitian: Test Bawaan Repositori vs Test Hasil GitHub Copilot Mode Agent
 
-Repositori ini berisi data pendukung untuk naskah **"Perbandingan Code Coverage dan Mutation Score antara Test Bawaan Repositori dan Test Hasil GitHub Copilot Mode Agent pada Dua Proyek Java"** (Wilda Maulida dan Novi Setiani, Universitas Islam Indonesia).
+Repositori ini berisi data pendukung untuk naskah **"Evaluasi Test Hasil GitHub Copilot Mode Agent terhadap Test Bawaan Repositori pada Proyek Java"** (Wilda Maulida dan Novi Setiani, Universitas Islam Indonesia).
 
 Penelitian ini membandingkan dua sumber test pada dua proyek Java open source:
 
