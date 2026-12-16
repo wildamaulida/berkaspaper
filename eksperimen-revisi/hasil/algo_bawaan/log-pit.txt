@@ -1,0 +1,340 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------< com.thealgorithms:Java >-----------------------
+[INFO] Building Java 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- jacoco:0.8.16:prepare-agent (default) @ Java ---
+[INFO] argLine set to "-javaagent:C:\\Users\\wilda\\.m2\\repository\\org\\jacoco\\org.jacoco.agent\\0.8.16\\org.jacoco.agent-0.8.16-runtime.jar=destfile=D:\\wilda\\Skripsiiii\\Rencana Project yang akan digunakan\\Claude\\eksperimen-revisi\\run\\algo_bawaan\\target\\jacoco.exec"
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ Java ---
+[INFO] skip non existing resourceDirectory D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\algo_bawaan\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ Java ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 266 source files with javac [debug release 21] to target\classes
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ Java ---
+[INFO] skip non existing resourceDirectory D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\algo_bawaan\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ Java ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 258 source files with javac [debug release 21] to target\test-classes
+[INFO] 
+[INFO] --- pitest:1.22.1:mutationCoverage (default-cli) @ Java ---
+[INFO] Root dir is : D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\algo_bawaan
+[INFO] Found plugin : Default csv report plugin
+[INFO] Found plugin : Default xml report plugin
+[INFO] Found plugin : Default html report plugin
+[INFO] Found plugin : Static initializer code detector plugin
+[INFO] Found plugin : Excluded annotations plugin
+[INFO] Found plugin : Try with resources filter
+[INFO] Found plugin : Inlined finally block filter plugin
+[INFO] Found plugin : Implicit null check filter
+[INFO] Found plugin : Method reference null check filter
+[INFO] Found plugin : For each loop filter
+[INFO] Found plugin : Enum junk filter
+[INFO] Found plugin : Record junk mutation filter
+[INFO] Found plugin : String switch filter
+[INFO] Found plugin : Assertions filter
+[INFO] Found plugin : Enum switch filter
+[INFO] Found plugin : Logging calls filter
+[INFO] Found plugin : Infinite for loop filter
+[INFO] Found plugin : Long running iterator loop filter
+[INFO] Found plugin : For loop counter filter
+[INFO] Found plugin : Kotlin junk mutations filter
+[INFO] Found plugin : Groovy junk mutations filter
+[INFO] Found plugin : Max mutations per class limit
+[INFO] Found plugin : Equals shortcut equivalent mutant filter
+[INFO] Found plugin : Trivial return vals equivalence filter
+[INFO] Found plugin : Filters mutants with line number <= 1
+[INFO] Found plugin : Division by one equivalent mutant filter
+[INFO] Found plugin : Lombok junk mutations filter
+[INFO] Found plugin : Filter mutations to defensive wrappers such as unmodifiableCollection on return or field write
+[INFO] Found plugin : Final field null assignment equivalent mutant filter
+[INFO] Found plugin : Mutant export plugin
+[INFO] Found plugin : Auto add java.awt.headless=true to keep keyboard focus on Mac OS
+[INFO] Found plugin : Auto set number of threads based on machine
+[INFO] Found plugin : Automatically add -ea to launch args to enable assertions
+[INFO] Found plugin : Default build verifier
+[INFO] Found plugin : Detect missing JUnit5 plugin
+[INFO] Found plugin : Detect missing TestNG plugin
+[INFO] Found plugin : Detect missing kotlin plugin
+[INFO] Found plugin : Detect missing spring plugin
+[INFO] Found plugin : Default coverage exporter
+[INFO] Found plugin : Basic test statistics
+[INFO] Found shared classpath plugin : Default mutation engine
+[INFO] Found shared classpath plugin : JUnit 5 test framework support
+[INFO] Found shared classpath plugin : JUnit plugin
+[INFO] Found shared classpath plugin : Support for mocking frameworks using javassist
+[INFO] Found shared classpath plugin : Reset environment for javassist
+[INFO] Available mutators : EXPERIMENTAL_ARGUMENT_PROPAGATION,FALSE_RETURNS,TRUE_RETURNS,CONDITIONALS_BOUNDARY,CONSTRUCTOR_CALLS,EMPTY_RETURNS,INCREMENTS,INLINE_CONSTS,INVERT_NEGS,MATH,NEGATE_CONDITIONALS,NON_VOID_METHOD_CALLS,NULL_RETURNS,PRIMITIVE_RETURNS,REMOVE_CONDITIONALS_EQUAL_IF,REMOVE_CONDITIONALS_EQUAL_ELSE,REMOVE_CONDITIONALS_ORDER_IF,REMOVE_CONDITIONALS_ORDER_ELSE,VOID_METHOD_CALLS,EXPERIMENTAL_BIG_DECIMAL,EXPERIMENTAL_BIG_INTEGER,EXPERIMENTAL_MEMBER_VARIABLE,EXPERIMENTAL_NAKED_RECEIVER,REMOVE_INCREMENTS,EXPERIMENTAL_SWITCH
+[INFO] Adding org.pitest:pitest-junit5-plugin to SUT classpath
+[INFO] Adding org.pitest:pitest to SUT classpath
+[INFO] Auto adding org.junit.platform:junit-platform-launcher:jar:6.1.3 < repo1-mirror (https://maven-central.storage-download.googleapis.com/maven2, default, releases) to classpath.
+[INFO] Mutating from D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\algo_bawaan\target\classes
+[INFO] Replacing properties in argLine "-javaagent:C:\\Users\\wilda\\.m2\\repository\\org\\jacoco\\org.jacoco.agent\\0.8.16\\org.jacoco.agent-0.8.16-runtime.jar=destfile=D:\\wilda\\Skripsiiii\\Rencana Project yang akan digunakan\\Claude\\eksperimen-revisi\\run\\algo_bawaan\\target\\jacoco.exec"
+11:42:48?PM PIT >> INFO : Verbose logging is disabled. If you encounter a problem, please enable it before reporting an issue.
+11:42:49?PM PIT >> INFO : Created 301 mutation test units in pre scan
+11:42:51?PM PIT >> INFO : Sending 593 test classes to minion
+11:42:51?PM PIT >> INFO : Sent tests to minion
+/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|11:43:09?PM PIT >> INFO : Calculated coverage in 19 seconds.
+11:43:09?PM PIT >> INFO : 2 tests took longer than 2000 ms
+11:43:09?PM PIT >> INFO : Slowest test ([engine:junit-jupiter]/[class:com.thealgorithms.datastructures.queues.TokenBucketTest]/[method:testRateLimiterWithSlowRequests()]) took 3001 ms
+11:43:09?PM PIT >> INFO : Largest test ([engine:junit-jupiter]/[class:com.thealgorithms.geometry.BentleyOttmannTest]/[method:testGridPattern()]) covered 305 blocks
+11:43:11?PM PIT >> INFO : Created 299 mutation test units
+11:43:30?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+/11:43:44?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+-\|/11:44:03?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:44:10?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+-11:44:21?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+\11:44:32?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:44:36?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:44:43?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+|/-11:45:01?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+\|11:45:15?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+/-\|11:45:35?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:45:40?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:45:45?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:45:50?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:45:55?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:45:59?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:46:04?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:46:08?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:46:13?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+/11:46:19?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:46:23?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:46:28?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:46:32?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:46:37?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:46:41?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:46:46?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:46:50?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:46:55?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:47:00?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:47:04?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:47:09?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:47:14?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:47:18?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:47:23?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:47:28?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:47:33?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+-11:47:39?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:47:44?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:47:49?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:47:55?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:48:00?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+\11:48:10?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+|/-\|/11:48:45?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:48:50?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:48:57?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:49:05?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:49:10?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:49:18?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:49:23?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+-11:49:32?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:49:37?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:49:42?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:49:47?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:49:52?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:49:57?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:50:02?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:50:07?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:50:12?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:50:17?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:50:21?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:50:26?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:50:31?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:50:36?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:50:41?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+\11:50:48?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:50:53?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+|11:51:01?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+/-\|/-\|/11:51:32?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:51:37?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:51:43?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:51:47?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:51:52?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:51:56?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+-11:52:01?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+\|11:52:09?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:52:14?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:52:18?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:52:23?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:52:27?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:52:32?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:52:36?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:52:41?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+/-11:52:50?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:52:55?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+\11:53:04?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+|/11:53:15?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+-\11:53:27?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+|/11:53:36?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+-\|/11:53:49?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+-\|/-11:54:10?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+\|/-\|/-\11:54:40?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:54:46?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:54:50?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+|/-11:55:02?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:55:07?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:55:11?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:55:16?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:55:20?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:55:25?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+\11:55:31?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+|/11:55:40?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:55:45?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:55:49?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+-\|/-\|/11:56:16?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+-\|/-11:56:32?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:56:37?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+\|/-\|/-\|/-\11:57:14?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:57:19?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:57:24?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:57:28?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:57:33?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:57:38?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:57:42?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:57:47?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:57:52?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:57:57?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:58:02?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:58:06?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:58:11?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:58:16?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+|/-\|/-11:58:35?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:58:39?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+\11:58:45?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+|/11:58:55?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+-\11:59:03?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+|/-\|11:59:15?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:59:19?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:59:24?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+/-\|11:59:35?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+/11:59:43?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+11:59:48?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+-11:59:55?PM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+\|12:00:03?AM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+/-\|/-\|/-\|12:00:34?AM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+/-12:00:43?AM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+\|/-\|12:01:00?AM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+12:01:05?AM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+/-\|/-\12:01:25?AM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+12:01:29?AM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+12:01:34?AM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+|12:01:40?AM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/12:03:10?AM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+-\|/-\|12:03:28?AM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+/-\|/-\|/12:03:53?AM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+-\|/-\|/-\|12:04:20?AM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+/-\|/-\|12:04:42?AM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+/-12:04:51?AM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+\|/12:05:00?AM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+12:05:04?AM PIT >> WARNING : Minion exited abnormally due to TIMED_OUT
+-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\12:07:06?AM PIT >> INFO : Completed in 1457 seconds
+================================================================================
+- Mutators
+================================================================================
+> org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+>> Generated 941 Killed 712 (76%)
+> KILLED 686 SURVIVED 135 TIMED_OUT 26 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 94 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+>> Generated 941 Killed 567 (60%)
+> KILLED 534 SURVIVED 280 TIMED_OUT 33 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 94 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator
+>> Generated 294 Killed 266 (90%)
+> KILLED 265 SURVIVED 12 TIMED_OUT 1 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 16 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.IncrementsMutator
+>> Generated 116 Killed 98 (84%)
+> KILLED 95 SURVIVED 8 TIMED_OUT 3 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 10 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+>> Generated 441 Killed 243 (55%)
+> KILLED 232 SURVIVED 64 TIMED_OUT 11 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 134 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+>> Generated 174 Killed 137 (79%)
+> KILLED 135 SURVIVED 14 TIMED_OUT 2 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 23 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.InvertNegsMutator
+>> Generated 13 Killed 11 (85%)
+> KILLED 9 SURVIVED 1 TIMED_OUT 2 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 1 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+>> Generated 1260 Killed 922 (73%)
+> KILLED 898 SURVIVED 253 TIMED_OUT 24 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 85 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+>> Generated 162 Killed 146 (90%)
+> KILLED 146 SURVIVED 4 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 12 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.MathMutator
+>> Generated 1552 Killed 1218 (78%)
+> KILLED 1176 SURVIVED 199 TIMED_OUT 42 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 135 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+>> Generated 218 Killed 181 (83%)
+> KILLED 178 SURVIVED 17 TIMED_OUT 3 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 20 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+>> Generated 105 Killed 91 (87%)
+> KILLED 89 SURVIVED 3 TIMED_OUT 2 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 11 
+--------------------------------------------------------------------------------
+================================================================================
+- Timings
+================================================================================
+> pre-scan for mutations : < 1 second
+> scan classpath : < 1 second
+> coverage and dependency analysis : 18 seconds
+> build mutation tests : 1 seconds
+> run mutation analysis : 23 minutes and 54 seconds
+--------------------------------------------------------------------------------
+> Total  : 24 minutes and 16 seconds
+--------------------------------------------------------------------------------
+> 2 tests took longer than 2000 ms
+> Slowest test ([engine:junit-jupiter]/[class:com.thealgorithms.datastructures.queues.TokenBucketTest]/[method:testRateLimiterWithSlowRequests()]) took 3001 ms
+> Largest test ([engine:junit-jupiter]/[class:com.thealgorithms.geometry.BentleyOttmannTest]/[method:testGridPattern()]) covered 305 blocks
+================================================================================
+- Statistics
+================================================================================
+>> Line Coverage (for mutated classes only): 6635/7975 (83%)
+>> 593 tests examined
+>> Generated 6217 mutations Killed 4592 (74%)
+>> Mutations with no coverage 635. Test strength 82%
+>> Ran 12664 tests (2.04 tests per mutation)
+Enhanced functionality available at https://www.arcmutate.com/
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  24:33 min
+[INFO] Finished at: 2026-12-15T00:07:06+07:00
+[INFO] ------------------------------------------------------------------------

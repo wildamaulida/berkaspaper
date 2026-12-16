@@ -1,0 +1,1182 @@
+{
+ "total": {
+  "petclinic_bawaan": {
+   "line": 86.44067796610169,
+   "branch": 67.3076923076923,
+   "lines": 1534,
+   "branches": 364,
+   "mutants": 668,
+   "killed": 344,
+   "timed_out": 4,
+   "survived": 226,
+   "no_coverage": 94,
+   "ms": 52.09580838323353,
+   "ts": 60.62717770034843
+  },
+  "petclinic_lama": {
+   "line": 43.089960886571056,
+   "branch": 26.64835164835165,
+   "lines": 1534,
+   "branches": 364,
+   "mutants": 668,
+   "killed": 169,
+   "timed_out": 4,
+   "survived": 115,
+   "no_coverage": 380,
+   "ms": 25.898203592814372,
+   "ts": 60.06944444444444
+  },
+  "petclinic_run1": {
+   "line": 98.63102998696219,
+   "branch": 95.87912087912088,
+   "lines": 1534,
+   "branches": 364,
+   "mutants": 668,
+   "killed": 593,
+   "timed_out": 4,
+   "survived": 62,
+   "no_coverage": 9,
+   "ms": 89.37125748502994,
+   "ts": 90.59180576631259
+  },
+  "petclinic_run2": {
+   "line": 98.82659713168188,
+   "branch": 95.87912087912088,
+   "lines": 1534,
+   "branches": 364,
+   "mutants": 668,
+   "killed": 610,
+   "timed_out": 4,
+   "survived": 49,
+   "no_coverage": 5,
+   "ms": 91.91616766467065,
+   "ts": 92.60935143288084
+  },
+  "petclinic_run3": {
+   "line": 98.76140808344198,
+   "branch": 95.87912087912088,
+   "lines": 1534,
+   "branches": 364,
+   "mutants": 668,
+   "killed": 636,
+   "timed_out": 4,
+   "survived": 21,
+   "no_coverage": 7,
+   "ms": 95.80838323353294,
+   "ts": 96.82299546142208
+  },
+  "algo_bawaan": {
+   "line": 87.4983806192512,
+   "branch": 82.43384038341321,
+   "lines": 7719,
+   "branches": 4799,
+   "mutants": 6217,
+   "killed": 4443,
+   "timed_out": 149,
+   "survived": 990,
+   "no_coverage": 635,
+   "ms": 73.86199131413865,
+   "ts": 82.26442135435327
+  },
+  "algo_lama": {
+   "line": 95.0123072936909,
+   "branch": 88.08085017712024,
+   "lines": 7719,
+   "branches": 4799,
+   "mutants": 6217,
+   "killed": 4752,
+   "timed_out": 144,
+   "survived": 1041,
+   "no_coverage": 280,
+   "ms": 78.75180955444748,
+   "ts": 82.46589186457807
+  },
+  "algo_run1": {
+   "line": 96.3855421686747,
+   "branch": 90.87309856220045,
+   "lines": 7719,
+   "branches": 4799,
+   "mutants": 6217,
+   "killed": 4875,
+   "timed_out": 142,
+   "survived": 1064,
+   "no_coverage": 136,
+   "ms": 80.69808589351777,
+   "ts": 82.50287781614865
+  },
+  "algo_run2": {
+   "line": 96.76123850239668,
+   "branch": 91.56074182121276,
+   "lines": 7719,
+   "branches": 4799,
+   "mutants": 6217,
+   "killed": 4943,
+   "timed_out": 139,
+   "survived": 1033,
+   "no_coverage": 102,
+   "ms": 81.74360624095223,
+   "ts": 83.10711365494686
+  },
+  "algo_run3": {
+   "line": 95.47868894934577,
+   "branch": 89.66451344030006,
+   "lines": 7719,
+   "branches": 4799,
+   "mutants": 6217,
+   "killed": 4781,
+   "timed_out": 132,
+   "survived": 1113,
+   "no_coverage": 191,
+   "ms": 79.02525333762264,
+   "ts": 81.53003650846333
+  }
+ },
+ "wilcoxon_algo": {
+  "line": {
+   "classes": 327,
+   "n_nonzero": 89,
+   "copilot_higher": 69,
+   "copilot_lower": 20,
+   "ties": 238,
+   "median_base": 100.0,
+   "median_copilot": 100.0,
+   "W": 615.5,
+   "p": 1.3877742754568586e-08,
+   "p_pratt": 7.245368632246008e-08,
+   "zero_base": 9,
+   "zero_copilot": 0,
+   "biggest_gain": [
+    [
+     100.0,
+     "com.thealgorithms.datastructures.lists.RandomNode.ListNode"
+    ],
+    [
+     100.0,
+     "com.thealgorithms.conversions.RgbHsvConversion"
+    ],
+    [
+     100.0,
+     "com.thealgorithms.conversions.HexaDecimalToBinary"
+    ],
+    [
+     100.0,
+     "com.thealgorithms.conversions.AnyBaseToAnyBase"
+    ],
+    [
+     91.0,
+     "com.thealgorithms.datastructures.lists.LinkOperations"
+    ],
+    [
+     87.0,
+     "com.thealgorithms.datastructures.lists.DoublyLinkedList"
+    ],
+    [
+     86.5,
+     "com.thealgorithms.stacks.MaximumMinimumWindow"
+    ],
+    [
+     64.3,
+     "com.thealgorithms.divideandconquer.ClosestPair"
+    ]
+   ],
+   "biggest_loss": [
+    [
+     -53.3,
+     "com.thealgorithms.graph.YensKShortestPaths.Path"
+    ],
+    [
+     -50.0,
+     "com.thealgorithms.datastructures.lists.MergeKSortedLinkedList.Node"
+    ],
+    [
+     -25.0,
+     "com.thealgorithms.conversions.WordsToNumberException"
+    ],
+    [
+     -10.0,
+     "com.thealgorithms.graph.AccountMerge.UnionFind"
+    ],
+    [
+     -9.1,
+     "com.thealgorithms.strings.Alphabetical"
+    ],
+    [
+     -7.4,
+     "com.thealgorithms.backtracking.RatInAMaze"
+    ],
+    [
+     -6.1,
+     "com.thealgorithms.backtracking.CrosswordSolver"
+    ],
+    [
+     -5.6,
+     "com.thealgorithms.stacks.TrappingRainwater"
+    ]
+   ]
+  },
+  "branch": {
+   "classes": 279,
+   "n_nonzero": 110,
+   "copilot_higher": 82,
+   "copilot_lower": 28,
+   "ties": 169,
+   "median_base": 100.0,
+   "median_copilot": 100.0,
+   "W": 977.0,
+   "p": 5.988548957250131e-10,
+   "p_pratt": 2.359873859672253e-08,
+   "zero_base": 8,
+   "zero_copilot": 1,
+   "biggest_gain": [
+    [
+     100.0,
+     "com.thealgorithms.datastructures.lists.RandomNode"
+    ],
+    [
+     100.0,
+     "com.thealgorithms.conversions.HexaDecimalToBinary"
+    ],
+    [
+     93.3,
+     "com.thealgorithms.stacks.MaximumMinimumWindow"
+    ],
+    [
+     89.3,
+     "com.thealgorithms.conversions.AnyBaseToAnyBase"
+    ],
+    [
+     84.1,
+     "com.thealgorithms.datastructures.lists.LinkOperations"
+    ],
+    [
+     80.0,
+     "com.thealgorithms.datastructures.lists.DoublyLinkedList"
+    ],
+    [
+     76.9,
+     "com.thealgorithms.divideandconquer.ClosestPair"
+    ],
+    [
+     75.0,
+     "com.thealgorithms.datastructures.heaps.FibonacciHeap.HeapNode"
+    ]
+   ],
+   "biggest_loss": [
+    [
+     -66.7,
+     "com.thealgorithms.graph.YensKShortestPaths.Path"
+    ],
+    [
+     -24.3,
+     "com.thealgorithms.backtracking.MazeRecursion"
+    ],
+    [
+     -20.0,
+     "com.thealgorithms.graph.AccountMerge.UnionFind"
+    ],
+    [
+     -14.3,
+     "com.thealgorithms.geometry.BentleyOttmann.Segment"
+    ],
+    [
+     -12.5,
+     "com.thealgorithms.stacks.TrappingRainwater"
+    ],
+    [
+     -11.1,
+     "com.thealgorithms.datastructures.queues.ThreadSafeQueue"
+    ],
+    [
+     -10.0,
+     "com.thealgorithms.stacks.PrefixToInfix"
+    ],
+    [
+     -10.0,
+     "com.thealgorithms.strings.HammingDistance"
+    ]
+   ]
+  },
+  "ms": {
+   "classes": 299,
+   "n_nonzero": 143,
+   "copilot_higher": 93,
+   "copilot_lower": 50,
+   "ties": 156,
+   "median_base": 88.88888888888889,
+   "median_copilot": 89.47368421052632,
+   "W": 3221.0,
+   "p": 0.00010296877608685387,
+   "p_pratt": 0.0001378967213798615,
+   "zero_base": 11,
+   "zero_copilot": 3,
+   "biggest_gain": [
+    [
+     100.0,
+     "com.thealgorithms.greedyalgorithms.MinimizingLateness.Job"
+    ],
+    [
+     100.0,
+     "com.thealgorithms.conversions.HexaDecimalToBinary"
+    ],
+    [
+     86.5,
+     "com.thealgorithms.conversions.RgbHsvConversion"
+    ],
+    [
+     75.0,
+     "com.thealgorithms.strings.Rotation"
+    ],
+    [
+     75.0,
+     "com.thealgorithms.datastructures.lists.RandomNode"
+    ],
+    [
+     73.3,
+     "com.thealgorithms.conversions.AnyBaseToAnyBase"
+    ],
+    [
+     70.0,
+     "com.thealgorithms.backtracking.AllPathsFromSourceToTarget"
+    ],
+    [
+     65.0,
+     "com.thealgorithms.datastructures.lists.LinkOperations"
+    ]
+   ],
+   "biggest_loss": [
+    [
+     -100.0,
+     "com.thealgorithms.conversions.WordsToNumberException"
+    ],
+    [
+     -40.0,
+     "com.thealgorithms.datastructures.queues.TokenBucket"
+    ],
+    [
+     -37.5,
+     "com.thealgorithms.graph.YensKShortestPaths.Path"
+    ],
+    [
+     -35.7,
+     "com.thealgorithms.greedyalgorithms.KCenters"
+    ],
+    [
+     -34.4,
+     "com.thealgorithms.backtracking.FloodFill"
+    ],
+    [
+     -31.8,
+     "com.thealgorithms.conversions.TemperatureConverter"
+    ],
+    [
+     -27.6,
+     "com.thealgorithms.geometry.BentleyOttmann.Segment"
+    ],
+    [
+     -25.0,
+     "com.thealgorithms.bitmanipulation.NumbersDifferentSigns"
+    ]
+   ]
+  }
+ },
+ "wilcoxon_algo_lama": {
+  "line": {
+   "classes": 327,
+   "n_nonzero": 90,
+   "copilot_higher": 64,
+   "copilot_lower": 26,
+   "ties": 237,
+   "median_base": 100.0,
+   "median_copilot": 100.0,
+   "W": 849.0,
+   "p": 1.4174343753347377e-06,
+   "p_pratt": 2.2659773855882563e-05,
+   "zero_base": 9,
+   "zero_copilot": 0,
+   "biggest_gain": [
+    [
+     100.0,
+     "com.thealgorithms.datastructures.lists.RandomNode.ListNode"
+    ],
+    [
+     100.0,
+     "com.thealgorithms.datastructures.lists.RandomNode"
+    ],
+    [
+     100.0,
+     "com.thealgorithms.datastructures.lists.LinkOperations"
+    ],
+    [
+     100.0,
+     "com.thealgorithms.conversions.HexaDecimalToBinary"
+    ],
+    [
+     97.3,
+     "com.thealgorithms.stacks.MaximumMinimumWindow"
+    ],
+    [
+     95.7,
+     "com.thealgorithms.datastructures.lists.DoublyLinkedList"
+    ],
+    [
+     89.5,
+     "com.thealgorithms.strings.Rotation"
+    ],
+    [
+     79.6,
+     "com.thealgorithms.conversions.AnyBaseToAnyBase"
+    ]
+   ],
+   "biggest_loss": [
+    [
+     -71.1,
+     "com.thealgorithms.backtracking.KnightsTour"
+    ],
+    [
+     -53.3,
+     "com.thealgorithms.graph.YensKShortestPaths.Path"
+    ],
+    [
+     -30.0,
+     "com.thealgorithms.backtracking.MazeRecursion"
+    ],
+    [
+     -25.0,
+     "com.thealgorithms.conversions.WordsToNumberException"
+    ],
+    [
+     -18.2,
+     "com.thealgorithms.backtracking.CrosswordSolver"
+    ],
+    [
+     -16.7,
+     "com.thealgorithms.greedyalgorithms.JobSequencing.Job"
+    ],
+    [
+     -10.4,
+     "com.thealgorithms.geometry.MidpointEllipse"
+    ],
+    [
+     -10.0,
+     "com.thealgorithms.graph.AccountMerge.UnionFind"
+    ]
+   ]
+  },
+  "branch": {
+   "classes": 279,
+   "n_nonzero": 118,
+   "copilot_higher": 84,
+   "copilot_lower": 34,
+   "ties": 161,
+   "median_base": 100.0,
+   "median_copilot": 100.0,
+   "W": 1568.5,
+   "p": 1.8298984946153685e-07,
+   "p_pratt": 8.477901908546468e-07,
+   "zero_base": 8,
+   "zero_copilot": 1,
+   "biggest_gain": [
+    [
+     100.0,
+     "com.thealgorithms.datastructures.lists.RandomNode"
+    ],
+    [
+     100.0,
+     "com.thealgorithms.datastructures.lists.LinkOperations"
+    ],
+    [
+     100.0,
+     "com.thealgorithms.datastructures.lists.DoublyLinkedList"
+    ],
+    [
+     100.0,
+     "com.thealgorithms.conversions.HexaDecimalToBinary"
+    ],
+    [
+     96.7,
+     "com.thealgorithms.stacks.MaximumMinimumWindow"
+    ],
+    [
+     78.6,
+     "com.thealgorithms.conversions.AnyBaseToAnyBase"
+    ],
+    [
+     76.9,
+     "com.thealgorithms.divideandconquer.ClosestPair"
+    ],
+    [
+     66.7,
+     "com.thealgorithms.strings.Rotation"
+    ]
+   ],
+   "biggest_loss": [
+    [
+     -66.7,
+     "com.thealgorithms.graph.YensKShortestPaths.Path"
+    ],
+    [
+     -50.0,
+     "com.thealgorithms.backtracking.KnightsTour"
+    ],
+    [
+     -38.6,
+     "com.thealgorithms.backtracking.MazeRecursion"
+    ],
+    [
+     -22.5,
+     "com.thealgorithms.geometry.LineIntersection"
+    ],
+    [
+     -20.0,
+     "com.thealgorithms.graph.AccountMerge.UnionFind"
+    ],
+    [
+     -19.6,
+     "com.thealgorithms.conversions.WordsToNumber"
+    ],
+    [
+     -16.7,
+     "com.thealgorithms.strings.KMP"
+    ],
+    [
+     -14.7,
+     "com.thealgorithms.backtracking.CrosswordSolver"
+    ]
+   ]
+  },
+  "ms": {
+   "classes": 299,
+   "n_nonzero": 140,
+   "copilot_higher": 94,
+   "copilot_lower": 46,
+   "ties": 159,
+   "median_base": 88.88888888888889,
+   "median_copilot": 90.9090909090909,
+   "W": 3013.5,
+   "p": 6.414990130981423e-05,
+   "p_pratt": 3.15809971858426e-05,
+   "zero_base": 11,
+   "zero_copilot": 4,
+   "biggest_gain": [
+    [
+     100.0,
+     "com.thealgorithms.greedyalgorithms.MinimizingLateness.Job"
+    ],
+    [
+     100.0,
+     "com.thealgorithms.datastructures.lists.RandomNode"
+    ],
+    [
+     100.0,
+     "com.thealgorithms.conversions.HexaDecimalToBinary"
+    ],
+    [
+     90.0,
+     "com.thealgorithms.datastructures.lists.DoublyLinkedList"
+    ],
+    [
+     87.5,
+     "com.thealgorithms.datastructures.lists.LinkOperations"
+    ],
+    [
+     83.3,
+     "com.thealgorithms.strings.Rotation"
+    ],
+    [
+     81.8,
+     "com.thealgorithms.stacks.MaximumMinimumWindow"
+    ],
+    [
+     73.3,
+     "com.thealgorithms.conversions.AnyBaseToAnyBase"
+    ]
+   ],
+   "biggest_loss": [
+    [
+     -100.0,
+     "com.thealgorithms.conversions.WordsToNumberException"
+    ],
+    [
+     -100.0,
+     "com.thealgorithms.greedyalgorithms.JobSequencing.Job"
+    ],
+    [
+     -60.0,
+     "com.thealgorithms.greedyalgorithms.MinimizingLateness"
+    ],
+    [
+     -50.0,
+     "com.thealgorithms.geometry.BentleyOttmann.StatusComparator"
+    ],
+    [
+     -50.0,
+     "com.thealgorithms.graph.YensKShortestPaths.Path"
+    ],
+    [
+     -41.2,
+     "com.thealgorithms.backtracking.KnightsTour"
+    ],
+    [
+     -36.6,
+     "com.thealgorithms.geometry.MidpointEllipse"
+    ],
+    [
+     -34.4,
+     "com.thealgorithms.backtracking.FloodFill"
+    ]
+   ]
+  }
+ },
+ "pkg_petclinic": {
+  "config": {
+   "lines": 20,
+   "base_line": 100.0,
+   "cop_line": 100.0,
+   "base_branch": null,
+   "cop_branch": null,
+   "base_ms": 0.0,
+   "cop_ms": 88.88888888888889
+  },
+  "mapper": {
+   "lines": 347,
+   "base_line": 76.657060518732,
+   "cop_line": 97.69452449567723,
+   "base_branch": 55.88235294117647,
+   "cop_branch": 94.11764705882354,
+   "base_ms": 34.78260869565217,
+   "cop_ms": 92.27053140096618
+  },
+  "model": {
+   "lines": 139,
+   "base_line": 84.1726618705036,
+   "cop_line": 95.68345323741008,
+   "base_branch": 55.55555555555556,
+   "cop_branch": 100.0,
+   "base_ms": 70.0,
+   "cop_ms": 98.0
+  },
+  "org.springframework.samples.petclinic": {
+   "lines": 3,
+   "base_line": 33.333333333333336,
+   "cop_line": 100.0,
+   "base_branch": null,
+   "cop_branch": null,
+   "base_ms": null,
+   "cop_ms": null
+  },
+  "repository.jdbc": {
+   "lines": 397,
+   "base_line": 92.9471032745592,
+   "cop_line": 99.49622166246851,
+   "base_branch": 82.6923076923077,
+   "cop_branch": 96.15384615384616,
+   "base_ms": 70.37037037037037,
+   "cop_ms": 88.88888888888889
+  },
+  "repository.jpa": {
+   "lines": 109,
+   "base_line": 96.3302752293578,
+   "cop_line": 98.1651376146789,
+   "base_branch": 76.66666666666667,
+   "cop_branch": 90.0,
+   "base_ms": 80.0,
+   "cop_ms": 77.77777777777777
+  },
+  "repository.springdatajpa": {
+   "lines": 32,
+   "base_line": 100.0,
+   "cop_line": 100.0,
+   "base_branch": 66.66666666666667,
+   "cop_branch": 100.0,
+   "base_ms": 62.5,
+   "cop_ms": 0.0
+  },
+  "rest.advice": {
+   "lines": 45,
+   "base_line": 97.77777777777777,
+   "cop_line": 100.0,
+   "base_branch": 50.0,
+   "cop_branch": 100.0,
+   "base_ms": 71.42857142857143,
+   "cop_ms": 92.85714285714286
+  },
+  "rest.controller": {
+   "lines": 302,
+   "base_line": 88.41059602649007,
+   "cop_line": 99.33774834437087,
+   "base_branch": 76.74418604651163,
+   "cop_branch": 98.83720930232558,
+   "base_ms": 47.45762711864407,
+   "cop_ms": 97.74011299435028
+  },
+  "rest.validation": {
+   "lines": 15,
+   "base_line": 100.0,
+   "cop_line": 100.0,
+   "base_branch": 100.0,
+   "cop_branch": 100.0,
+   "base_ms": 11.11111111111111,
+   "cop_ms": 100.0
+  },
+  "security": {
+   "lines": 26,
+   "base_line": 69.23076923076923,
+   "cop_line": 100.0,
+   "base_branch": null,
+   "cop_branch": null,
+   "base_ms": 0.0,
+   "cop_ms": 0.0
+  },
+  "service": {
+   "lines": 67,
+   "base_line": 98.50746268656717,
+   "cop_line": 100.0,
+   "base_branch": 66.66666666666667,
+   "cop_branch": 100.0,
+   "base_ms": 93.75,
+   "cop_ms": 100.0
+  },
+  "util": {
+   "lines": 30,
+   "base_line": 13.333333333333334,
+   "cop_line": 96.66666666666667,
+   "base_branch": 40.0,
+   "cop_branch": 90.0,
+   "base_ms": 17.647058823529413,
+   "cop_ms": 70.58823529411765
+  }
+ },
+ "pkg_algo": {
+  "backtracking": {
+   "lines": 474,
+   "base_line": 93.24894514767932,
+   "cop_line": 96.62447257383967,
+   "base_branch": 90.04739336492891,
+   "cop_branch": 90.04739336492891,
+   "base_ms": 80.89668615984405,
+   "cop_ms": 83.4307992202729
+  },
+  "bitmanipulation": {
+   "lines": 303,
+   "base_line": 95.04950495049505,
+   "cop_line": 97.35973597359735,
+   "base_branch": 92.81767955801105,
+   "cop_branch": 97.79005524861878,
+   "base_ms": 91.98895027624309,
+   "cop_ms": 92.54143646408839
+  },
+  "conversions": {
+   "lines": 977,
+   "base_line": 83.93039918116683,
+   "cop_line": 98.87410440122825,
+   "base_branch": 69.68641114982579,
+   "cop_branch": 88.15331010452962,
+   "base_ms": 71.54362416107382,
+   "cop_ms": 86.04026845637584
+  },
+  "datastructures.heaps": {
+   "lines": 691,
+   "base_line": 85.67293777134587,
+   "cop_line": 97.39507959479016,
+   "base_branch": 78.125,
+   "cop_branch": 92.89772727272727,
+   "base_ms": 64.31159420289855,
+   "cop_ms": 72.46376811594203
+  },
+  "datastructures.lists": {
+   "lines": 1069,
+   "base_line": 70.6267539756782,
+   "cop_line": 91.48737137511694,
+   "base_branch": 70.3125,
+   "cop_branch": 87.5,
+   "base_ms": 58.42911877394636,
+   "cop_ms": 77.58620689655173
+  },
+  "datastructures.queues": {
+   "lines": 400,
+   "base_line": 90.25,
+   "cop_line": 98.75,
+   "base_branch": 91.56626506024097,
+   "cop_branch": 97.59036144578313,
+   "base_ms": 81.43939393939394,
+   "cop_ms": 82.1969696969697
+  },
+  "divideandconquer": {
+   "lines": 336,
+   "base_line": 69.94047619047619,
+   "cop_line": 99.4047619047619,
+   "base_branch": 62.19512195121951,
+   "cop_branch": 95.73170731707317,
+   "base_ms": 60.35805626598466,
+   "cop_ms": 78.77237851662404
+  },
+  "geometry": {
+   "lines": 532,
+   "base_line": 94.3609022556391,
+   "cop_line": 95.48872180451127,
+   "base_branch": 82.3529411764706,
+   "cop_branch": 86.17647058823529,
+   "base_ms": 64.05990016638935,
+   "cop_ms": 66.22296173044926
+  },
+  "graph": {
+   "lines": 1205,
+   "base_line": 93.3609958506224,
+   "cop_line": 94.60580912863071,
+   "base_branch": 84.02777777777777,
+   "cop_branch": 86.92129629629629,
+   "base_ms": 72.96650717703349,
+   "cop_ms": 76.79425837320574
+  },
+  "greedyalgorithms": {
+   "lines": 216,
+   "base_line": 96.75925925925925,
+   "cop_line": 100.0,
+   "base_branch": 91.96428571428571,
+   "cop_branch": 98.21428571428571,
+   "base_ms": 86.25,
+   "cop_ms": 87.5
+  },
+  "slidingwindow": {
+   "lines": 169,
+   "base_line": 100.0,
+   "cop_line": 100.0,
+   "base_branch": 93.75,
+   "cop_branch": 99.10714285714286,
+   "base_ms": 93.49112426035504,
+   "cop_ms": 93.49112426035504
+  },
+  "stacks": {
+   "lines": 463,
+   "base_line": 89.20086393088553,
+   "cop_line": 96.76025917926566,
+   "base_branch": 85.02994011976048,
+   "cop_branch": 93.41317365269461,
+   "base_ms": 78.10457516339869,
+   "cop_ms": 85.62091503267973
+  },
+  "strings": {
+   "lines": 884,
+   "base_line": 95.36199095022624,
+   "cop_line": 96.71945701357465,
+   "base_branch": 93.24324324324324,
+   "cop_branch": 92.94294294294295,
+   "base_ms": 84.17085427135679,
+   "cop_ms": 82.66331658291458
+  }
+ },
+ "static": {
+  "petclinic_bawaan": {
+   "files": 21,
+   "test_methods": 125,
+   "assert_per_method": 2.368,
+   "lines_per_method": 10.832,
+   "parameterized_pct": 0.0,
+   "negative_pct": 32.8,
+   "zero_assert": 1,
+   "suspected_bug_methods": 0,
+   "suspected_bug_tag_occurrences": 0
+  },
+  "petclinic_lama": {
+   "files": 16,
+   "test_methods": 49,
+   "assert_per_method": 2.7346938775510203,
+   "lines_per_method": 10.26530612244898,
+   "parameterized_pct": 0.0,
+   "negative_pct": 10.204081632653061,
+   "zero_assert": 0,
+   "suspected_bug_methods": 0,
+   "suspected_bug_tag_occurrences": 0
+  },
+  "petclinic_run1": {
+   "files": 26,
+   "test_methods": 201,
+   "assert_per_method": 3.512437810945274,
+   "lines_per_method": 15.189054726368159,
+   "parameterized_pct": 0.0,
+   "negative_pct": 8.955223880597014,
+   "zero_assert": 1,
+   "suspected_bug_methods": 6,
+   "suspected_bug_tag_occurrences": 6
+  },
+  "petclinic_run2": {
+   "files": 57,
+   "test_methods": 164,
+   "assert_per_method": 3.957317073170732,
+   "lines_per_method": 18.01219512195122,
+   "parameterized_pct": 0.0,
+   "negative_pct": 11.585365853658537,
+   "zero_assert": 0,
+   "suspected_bug_methods": 8,
+   "suspected_bug_tag_occurrences": 7
+  },
+  "petclinic_run3": {
+   "files": 25,
+   "test_methods": 108,
+   "assert_per_method": 6.277777777777778,
+   "lines_per_method": 20.824074074074073,
+   "parameterized_pct": 1.8518518518518519,
+   "negative_pct": 32.407407407407405,
+   "zero_assert": 1,
+   "suspected_bug_methods": 8,
+   "suspected_bug_tag_occurrences": 8
+  },
+  "algo_bawaan": {
+   "files": 258,
+   "test_methods": 1319,
+   "assert_per_method": 1.9219105382865806,
+   "lines_per_method": 7.329037149355573,
+   "parameterized_pct": 10.993176648976497,
+   "negative_pct": 11.902956785443518,
+   "zero_assert": 75,
+   "suspected_bug_methods": 0,
+   "suspected_bug_tag_occurrences": 0
+  },
+  "algo_lama": {
+   "files": 268,
+   "test_methods": 720,
+   "assert_per_method": 2.7958333333333334,
+   "lines_per_method": 8.645833333333334,
+   "parameterized_pct": 7.5,
+   "negative_pct": 22.22222222222222,
+   "zero_assert": 42,
+   "suspected_bug_methods": 84,
+   "suspected_bug_tag_occurrences": 62
+  },
+  "algo_run1": {
+   "files": 266,
+   "test_methods": 602,
+   "assert_per_method": 3.3289036544850497,
+   "lines_per_method": 7.808970099667774,
+   "parameterized_pct": 0.4983388704318937,
+   "negative_pct": 7.475083056478406,
+   "zero_assert": 5,
+   "suspected_bug_methods": 47,
+   "suspected_bug_tag_occurrences": 43
+  },
+  "algo_run2": {
+   "files": 123,
+   "test_methods": 526,
+   "assert_per_method": 3.807984790874525,
+   "lines_per_method": 8.834600760456274,
+   "parameterized_pct": 4.752851711026616,
+   "negative_pct": 19.011406844106464,
+   "zero_assert": 26,
+   "suspected_bug_methods": 57,
+   "suspected_bug_tag_occurrences": 46
+  },
+  "algo_run3": {
+   "files": 265,
+   "test_methods": 620,
+   "assert_per_method": 3.4951612903225806,
+   "lines_per_method": 7.558064516129032,
+   "parameterized_pct": 0.16129032258064516,
+   "negative_pct": 20.0,
+   "zero_assert": 0,
+   "suspected_bug_methods": 66,
+   "suspected_bug_tag_occurrences": 62
+  }
+ },
+ "surefire": {
+  "petclinic_bawaan": {
+   "tests": 236,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "petclinic_lama": {
+   "tests": 49,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "petclinic_run1": {
+   "tests": 195,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "petclinic_run2": {
+   "tests": 157,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "petclinic_run3": {
+   "tests": 103,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "algo_bawaan": {
+   "tests": 2256,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "algo_lama": {
+   "tests": 952,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "algo_run1": {
+   "tests": 569,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "algo_run2": {
+   "tests": 572,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "algo_run3": {
+   "tests": 564,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  }
+ },
+ "sb_overlap": {
+  "petclinic": {
+   "per_run": [
+    2,
+    7,
+    3
+   ],
+   "all3": [],
+   "union": 11,
+   "atleast2": 1
+  },
+  "algo": {
+   "per_run": [
+    38,
+    31,
+    46
+   ],
+   "all3": [
+    "CursorLinkedListTest",
+    "DoublyLinkedListTest",
+    "GenericHeapTest",
+    "MinPriorityQueueTest",
+    "PalindromeSinglyLinkedListTest",
+    "QueueByTwoStacksTest",
+    "SinglyLinkedListTest"
+   ],
+   "union": 80,
+   "atleast2": 28
+  }
+ },
+ "effort": {
+  "petclinic_run1": {
+   "requests": 1,
+   "models": [
+    "gpt-6-luna"
+   ],
+   "minutes": 172.83043333333333,
+   "credits": 56.6917075,
+   "input_tokens": 37767849,
+   "cached_tokens": 37088200,
+   "output_tokens": 222214,
+   "tool_calls": 456,
+   "terminal_cmds": 122,
+   "mvn_cmds": 58,
+   "pit_cmds": 2,
+   "edits": 97,
+   "subagents": 1,
+   "start": "2026-12-15 01:02:02.856000"
+  },
+  "petclinic_run2": {
+   "requests": 1,
+   "models": [
+    "GPT-6 Luna"
+   ],
+   "minutes": 147.49665,
+   "credits": 73.17458,
+   "input_tokens": 50743268,
+   "cached_tokens": 49968225,
+   "output_tokens": 270434,
+   "tool_calls": 645,
+   "terminal_cmds": 117,
+   "mvn_cmds": 64,
+   "pit_cmds": 3,
+   "edits": 191,
+   "subagents": 0,
+   "start": "2026-12-15 13:53:14.222000"
+  },
+  "petclinic_run3": {
+   "requests": 1,
+   "models": [
+    "GPT-6 Luna"
+   ],
+   "minutes": 286.0113,
+   "credits": 110.265912,
+   "input_tokens": 70462734,
+   "cached_tokens": 69101212,
+   "output_tokens": 483011,
+   "tool_calls": 876,
+   "terminal_cmds": 215,
+   "mvn_cmds": 79,
+   "pit_cmds": 12,
+   "edits": 135,
+   "subagents": 1,
+   "start": "2026-12-16 01:08:18.052000"
+  },
+  "algo_run1": {
+   "requests": 1,
+   "models": [
+    "GPT-6 Luna"
+   ],
+   "minutes": 255.1025,
+   "credits": 96.869127,
+   "input_tokens": 53531327,
+   "cached_tokens": 52198977,
+   "output_tokens": 560422,
+   "tool_calls": 411,
+   "terminal_cmds": 133,
+   "mvn_cmds": 63,
+   "pit_cmds": 18,
+   "edits": 56,
+   "subagents": 13,
+   "start": "2026-12-15 07:34:08.154000"
+  },
+  "algo_run2": {
+   "requests": 1,
+   "models": [
+    "GPT-6 Luna"
+   ],
+   "minutes": 363.66946666666666,
+   "credits": 141.491969,
+   "input_tokens": 79824534,
+   "cached_tokens": 77683019,
+   "output_tokens": 740945,
+   "tool_calls": 1285,
+   "terminal_cmds": 535,
+   "mvn_cmds": 199,
+   "pit_cmds": 24,
+   "edits": 293,
+   "subagents": 13,
+   "start": "2026-12-15 18:32:46.138000"
+  },
+  "algo_run3": {
+   "requests": 1,
+   "models": [
+    "GPT-6 Luna"
+   ],
+   "minutes": 165.12533333333334,
+   "credits": 68.7641645,
+   "input_tokens": 32878328,
+   "cached_tokens": 31747177,
+   "output_tokens": 457630,
+   "tool_calls": 829,
+   "terminal_cmds": 337,
+   "mvn_cmds": 75,
+   "pit_cmds": 1,
+   "edits": 430,
+   "subagents": 14,
+   "start": "2026-12-16 06:27:06.584000"
+  }
+ }
+}

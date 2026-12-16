@@ -1,0 +1,516 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------< org.springframework.samples:spring-petclinic-rest >----------
+[INFO] Building spring-petclinic-rest 4.0.2
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- enforcer:3.6.2:enforce (enforce-java) @ spring-petclinic-rest ---
+[INFO] Rule 0: org.apache.maven.enforcer.rules.version.RequireJavaVersion passed
+[INFO] 
+[INFO] --- enforcer:3.6.2:enforce (enforce-maven) @ spring-petclinic-rest ---
+[INFO] Rule 0: org.apache.maven.enforcer.rules.version.RequireMavenVersion passed
+[INFO] 
+[INFO] --- jacoco:0.8.16:prepare-agent (prepare-agent) @ spring-petclinic-rest ---
+[INFO] argLine set to "-javaagent:C:\\Users\\wilda\\.m2\\repository\\org\\jacoco\\org.jacoco.agent\\0.8.16\\org.jacoco.agent-0.8.16-runtime.jar=destfile=D:\\wilda\\Skripsiiii\\Rencana Project yang akan digunakan\\Claude\\eksperimen-revisi\\run\\petclinic_run1\\target\\jacoco.exec,excludes=**/org/springframework/samples/petclinic/rest/dto/**:**/org/springframework/samples/petclinic/rest/api/**"
+[INFO] 
+[INFO] --- openapi-generator:7.22.0:generate (default) @ spring-petclinic-rest ---
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by com.github.benmanes.caffeine.cache.UnsafeAccess (file:/C:/Users/wilda/.m2/repository/com/github/ben-manes/caffeine/caffeine/2.9.3/caffeine-2.9.3.jar)
+WARNING: Please consider reporting this to the maintainers of class com.github.benmanes.caffeine.cache.UnsafeAccess
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[INFO] Generating with dryRun=false
+[INFO] OpenAPI Generator: spring (server)
+[INFO] Generator 'spring' is considered stable.
+[INFO] ----------------------------------
+[INFO] Environment variable JAVA_POST_PROCESS_FILE not defined so the Java code may not be properly formatted. To define it, try 'export JAVA_POST_PROCESS_FILE="/usr/local/bin/clang-format -i"' (Linux/Mac)
+[INFO] NOTE: To enable file post-processing, 'enablePostProcessFile' must be set to `true` (--enable-post-process-file for CLI).
+[INFO] Invoker Package Name, originally not set, is now derived from api package name: org.springframework.samples.petclinic.rest
+[INFO] Defaulting includeHttpRequestContext to 'false' for blocking
+[INFO] Processing operation failingRequest
+[INFO] Processing operation listOwners
+[INFO] Processing operation addOwner
+[INFO] Processing operation listOwnersPage
+[INFO] Processing operation getOwner
+[INFO] Processing operation updateOwner
+[INFO] Processing operation deleteOwner
+[INFO] Processing operation addPetToOwner
+[INFO] Processing operation getOwnersPet
+[INFO] Processing operation updateOwnersPet
+[INFO] Processing operation addVisitToOwner
+[INFO] Processing operation listPetTypes
+[INFO] Processing operation addPetType
+[INFO] Processing operation getPetType
+[INFO] Processing operation updatePetType
+[INFO] Processing operation deletePetType
+[INFO] Processing operation listPets
+[INFO] Processing operation getPet
+[INFO] Processing operation updatePet
+[INFO] Processing operation deletePet
+[INFO] Processing operation listVisits
+[INFO] Processing operation addVisit
+[INFO] Processing operation getVisit
+[INFO] Processing operation updateVisit
+[INFO] Processing operation deleteVisit
+[INFO] Processing operation listSpecialties
+[INFO] Processing operation addSpecialty
+[INFO] Processing operation getSpecialty
+[INFO] Processing operation updateSpecialty
+[INFO] Processing operation deleteSpecialty
+[INFO] Processing operation listVets
+[INFO] Processing operation addVet
+[INFO] Processing operation getVet
+[INFO] Processing operation updateVet
+[INFO] Processing operation deleteVet
+[INFO] Processing operation addUser
+[INFO] writing file D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\petclinic_run1\target\generated-sources\openapi\src\main\java\org\springframework\samples\petclinic\rest\dto\OwnerDto.java
+[INFO] writing file D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\petclinic_run1\target\generated-sources\openapi\src\main\java\org\springframework\samples\petclinic\rest\dto\OwnerFieldsDto.java
+[INFO] writing file D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\petclinic_run1\target\generated-sources\openapi\src\main\java\org\springframework\samples\petclinic\rest\dto\OwnerPageDto.java
+[INFO] writing file D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\petclinic_run1\target\generated-sources\openapi\src\main\java\org\springframework\samples\petclinic\rest\dto\PetDto.java
+[INFO] writing file D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\petclinic_run1\target\generated-sources\openapi\src\main\java\org\springframework\samples\petclinic\rest\dto\PetFieldsDto.java
+[INFO] writing file D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\petclinic_run1\target\generated-sources\openapi\src\main\java\org\springframework\samples\petclinic\rest\dto\PetTypeDto.java
+[INFO] writing file D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\petclinic_run1\target\generated-sources\openapi\src\main\java\org\springframework\samples\petclinic\rest\dto\PetTypeFieldsDto.java
+[INFO] writing file D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\petclinic_run1\target\generated-sources\openapi\src\main\java\org\springframework\samples\petclinic\rest\dto\ProblemDetailDto.java
+[INFO] writing file D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\petclinic_run1\target\generated-sources\openapi\src\main\java\org\springframework\samples\petclinic\rest\dto\RoleDto.java
+[INFO] writing file D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\petclinic_run1\target\generated-sources\openapi\src\main\java\org\springframework\samples\petclinic\rest\dto\SpecialtyDto.java
+[INFO] writing file D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\petclinic_run1\target\generated-sources\openapi\src\main\java\org\springframework\samples\petclinic\rest\dto\UserDto.java
+[INFO] writing file D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\petclinic_run1\target\generated-sources\openapi\src\main\java\org\springframework\samples\petclinic\rest\dto\ValidationMessageDto.java
+[INFO] writing file D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\petclinic_run1\target\generated-sources\openapi\src\main\java\org\springframework\samples\petclinic\rest\dto\VetDto.java
+[INFO] writing file D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\petclinic_run1\target\generated-sources\openapi\src\main\java\org\springframework\samples\petclinic\rest\dto\VetFieldsDto.java
+[INFO] writing file D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\petclinic_run1\target\generated-sources\openapi\src\main\java\org\springframework\samples\petclinic\rest\dto\VisitDto.java
+[INFO] writing file D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\petclinic_run1\target\generated-sources\openapi\src\main\java\org\springframework\samples\petclinic\rest\dto\VisitFieldsDto.java
+[WARNING] No application/json content media type found in response. Response examples can currently only be generated for application/json media type.
+[INFO] writing file D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\petclinic_run1\target\generated-sources\openapi\src\main\java\org\springframework\samples\petclinic\rest\api\OopsApi.java
+[INFO] writing file D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\petclinic_run1\target\generated-sources\openapi\src\main\java\org\springframework\samples\petclinic\rest\api\OwnersApi.java
+[INFO] writing file D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\petclinic_run1\target\generated-sources\openapi\src\main\java\org\springframework\samples\petclinic\rest\api\PetsApi.java
+[INFO] writing file D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\petclinic_run1\target\generated-sources\openapi\src\main\java\org\springframework\samples\petclinic\rest\api\PettypesApi.java
+[INFO] writing file D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\petclinic_run1\target\generated-sources\openapi\src\main\java\org\springframework\samples\petclinic\rest\api\SpecialtiesApi.java
+[INFO] writing file D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\petclinic_run1\target\generated-sources\openapi\src\main\java\org\springframework\samples\petclinic\rest\api\UsersApi.java
+[INFO] writing file D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\petclinic_run1\target\generated-sources\openapi\src\main\java\org\springframework\samples\petclinic\rest\api\V2Api.java
+[INFO] writing file D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\petclinic_run1\target\generated-sources\openapi\src\main\java\org\springframework\samples\petclinic\rest\api\VetsApi.java
+[INFO] writing file D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\petclinic_run1\target\generated-sources\openapi\src\main\java\org\springframework\samples\petclinic\rest\api\VisitsApi.java
+[INFO] Skipping generation of Webhooks.
+[INFO] writing file D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\petclinic_run1\target\generated-sources\openapi\pom.xml
+[INFO] writing file D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\petclinic_run1\target\generated-sources\openapi\README.md
+[INFO] writing file D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\petclinic_run1\target\generated-sources\openapi\src\main\java\org\springframework\samples\petclinic\rest\api\ApiUtil.java
+[INFO] Skipped D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\petclinic_run1\target\generated-sources\openapi\.openapi-generator-ignore (Skipped by supportingFiles options supplied by user.)
+[INFO] writing file D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\petclinic_run1\target\generated-sources\openapi\.openapi-generator\VERSION
+[INFO] writing file D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\petclinic_run1\target\generated-sources\openapi\.openapi-generator\FILES
+############################################################################################
+# Thanks for using OpenAPI Generator.                                                      #
+# We appreciate your support! Please consider donation to help us maintain this project.   #
+# https://opencollective.com/openapi_generator/donate                                      #
+############################################################################################
+[INFO] 
+[INFO] --- build-helper:3.6.1:add-source (add-source) @ spring-petclinic-rest ---
+[INFO] Source directory: D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\petclinic_run1\target\generated-sources\openapi\src\main\java added.
+[INFO] 
+[INFO] --- spring-boot:4.0.6:build-info (default) @ spring-petclinic-rest ---
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ spring-petclinic-rest ---
+[INFO] Copying 5 resources from src\main\resources to target\classes
+[INFO] Copying 15 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ spring-petclinic-rest ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ spring-petclinic-rest ---
+[INFO] skip non existing resourceDirectory D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\petclinic_run1\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ spring-petclinic-rest ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 26 source files with javac [debug parameters release 17] to target\test-classes
+[INFO] Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperSuspectedBugTest.java:[41,43] cannot access Owner
+  class file for Owner not found
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperSuspectedBugTest.java:[56,37] cannot access Pet
+  class file for Pet not found
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperSuspectedBugTest.java:[69,37] cannot access Vet
+  class file for Vet not found
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[71,47] incompatible types: org.springframework.samples.petclinic.model.Owner cannot be converted to Owner
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[72,48] incompatible types: Owner cannot be converted to org.springframework.samples.petclinic.model.Owner
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[101,42] incompatible types: Owner cannot be converted to org.springframework.samples.petclinic.model.Owner
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[119,36] incompatible types: inferred type does not conform to equality constraint(s)
+    inferred: java.lang.Object
+    equality constraints(s): Owner
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[120,59] incompatible types: cannot infer type arguments for org.springframework.data.domain.PageImpl<>
+    reason: inference variable T has incompatible bounds
+      equality constraints: Owner,E
+      lower bounds: org.springframework.samples.petclinic.model.Owner
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[140,34] incompatible types: Pet cannot be converted to org.springframework.samples.petclinic.model.Pet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[141,47] incompatible types: org.springframework.samples.petclinic.model.Pet cannot be converted to Pet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[151,29] incompatible types: inferred type does not conform to equality constraint(s)
+    inferred: java.lang.Object
+    equality constraints(s): Pet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[164,34] incompatible types: Pet cannot be converted to org.springframework.samples.petclinic.model.Pet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[165,47] incompatible types: org.springframework.samples.petclinic.model.Pet cannot be converted to Pet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[183,34] incompatible types: Pet cannot be converted to org.springframework.samples.petclinic.model.Pet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[199,47] cannot access PetType
+  class file for PetType not found
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[200,49] incompatible types: PetType cannot be converted to org.springframework.samples.petclinic.model.PetType
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[201,59] incompatible types: org.springframework.samples.petclinic.model.PetType cannot be converted to PetType
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[202,68] incompatible types: org.springframework.samples.petclinic.model.PetType cannot be converted to PetType
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[203,53] incompatible types: PetType cannot be converted to org.springframework.samples.petclinic.model.PetType
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[213,38] incompatible types: inference variable E has incompatible bounds
+    equality constraints: PetType
+    lower bounds: org.springframework.samples.petclinic.model.PetType
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[214,34] incompatible types: inference variable E has incompatible bounds
+    equality constraints: PetType
+    lower bounds: org.springframework.samples.petclinic.model.PetType
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[227,55] cannot access Specialty
+  class file for Specialty not found
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[228,65] incompatible types: org.springframework.samples.petclinic.model.Specialty cannot be converted to Specialty
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[234,40] incompatible types: inference variable E has incompatible bounds
+    equality constraints: Specialty
+    lower bounds: org.springframework.samples.petclinic.model.Specialty
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[236,35] incompatible types: inferred type does not conform to equality constraint(s)
+    inferred: java.lang.Object
+    equality constraints(s): Specialty
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[251,33] cannot access User
+  class file for User not found
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[252,40] incompatible types: User cannot be converted to org.springframework.samples.petclinic.model.User
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[263,46] incompatible types: User cannot be converted to org.springframework.samples.petclinic.model.User
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[266,41] cannot access Role
+  class file for Role not found
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[268,31] incompatible types: inferred type does not conform to equality constraint(s)
+    inferred: java.lang.Object
+    equality constraints(s): Role
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[284,41] incompatible types: org.springframework.samples.petclinic.model.Vet cannot be converted to Vet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[285,40] incompatible types: Vet cannot be converted to org.springframework.samples.petclinic.model.Vet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[286,42] incompatible types: Vet cannot be converted to org.springframework.samples.petclinic.model.Vet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[302,34] incompatible types: inference variable E has incompatible bounds
+    equality constraints: Vet
+    lower bounds: org.springframework.samples.petclinic.model.Vet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[313,42] cannot access Visit
+  class file for Visit not found
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[314,53] incompatible types: org.springframework.samples.petclinic.model.Visit cannot be converted to Visit
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[315,50] incompatible types: Visit cannot be converted to org.springframework.samples.petclinic.model.Visit
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[330,36] incompatible types: inference variable E has incompatible bounds
+    equality constraints: Visit
+    lower bounds: org.springframework.samples.petclinic.model.Visit
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[331,31] incompatible types: inferred type does not conform to equality constraint(s)
+    inferred: java.lang.Object
+    equality constraints(s): Visit
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[338,46] incompatible types: Owner cannot be converted to org.springframework.samples.petclinic.model.Owner
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[346,31] incompatible types: inferred type does not conform to equality constraint(s)
+    inferred: java.lang.Object
+    equality constraints(s): Owner
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[357,53] incompatible types: org.springframework.samples.petclinic.model.Pet cannot be converted to Pet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[369,29] incompatible types: inferred type does not conform to equality constraint(s)
+    inferred: java.lang.Object
+    equality constraints(s): Pet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[371,29] incompatible types: inferred type does not conform to equality constraint(s)
+    inferred: java.lang.Object
+    equality constraints(s): PetType
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[387,33] incompatible types: inferred type does not conform to equality constraint(s)
+    inferred: java.lang.Object
+    equality constraints(s): PetType
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[398,35] incompatible types: inferred type does not conform to equality constraint(s)
+    inferred: java.lang.Object
+    equality constraints(s): Specialty
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[410,38] incompatible types: User cannot be converted to org.springframework.samples.petclinic.model.User
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[411,50] incompatible types: org.springframework.samples.petclinic.model.User cannot be converted to User
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[422,30] incompatible types: inferred type does not conform to equality constraint(s)
+    inferred: java.lang.Object
+    equality constraints(s): Role
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[436,29] incompatible types: inferred type does not conform to equality constraint(s)
+    inferred: java.lang.Object
+    equality constraints(s): Vet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[445,47] incompatible types: org.springframework.samples.petclinic.model.Visit cannot be converted to Visit
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[451,31] incompatible types: inferred type does not conform to equality constraint(s)
+    inferred: java.lang.Object
+    equality constraints(s): Visit
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/CatalogRestControllerTest.java:[39,29] cannot access ClinicService
+  class file for ClinicService not found
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/CatalogRestControllerTest.java:[40,59] incompatible types: org.springframework.samples.petclinic.service.ClinicService cannot be converted to ClinicService
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/CatalogRestControllerTest.java:[49,27] incompatible types: inferred type does not conform to equality constraint(s)
+    inferred: java.lang.Object
+    equality constraints(s): PetType
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/CatalogRestControllerTest.java:[63,27] incompatible types: inferred type does not conform to equality constraint(s)
+    inferred: java.lang.Object
+    equality constraints(s): PetType
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/CatalogRestControllerTest.java:[78,41] incompatible types: org.springframework.samples.petclinic.model.PetType cannot be converted to PetType
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/CatalogRestControllerTest.java:[98,39] incompatible types: inference variable T has incompatible bounds
+    equality constraints: org.springframework.samples.petclinic.model.PetType
+    upper bounds: PetType,java.lang.Object
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/CatalogRestControllerTest.java:[108,41] incompatible types: org.springframework.samples.petclinic.model.PetType cannot be converted to PetType
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/CatalogRestControllerTest.java:[139,41] incompatible types: org.springframework.samples.petclinic.model.PetType cannot be converted to PetType
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/CatalogRestControllerTest.java:[184,29] incompatible types: inferred type does not conform to equality constraint(s)
+    inferred: java.lang.Object
+    equality constraints(s): Specialty
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/CatalogRestControllerTest.java:[198,29] incompatible types: inferred type does not conform to equality constraint(s)
+    inferred: java.lang.Object
+    equality constraints(s): Specialty
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/CatalogRestControllerTest.java:[213,45] incompatible types: org.springframework.samples.petclinic.model.Specialty cannot be converted to Specialty
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/CatalogRestControllerTest.java:[233,41] incompatible types: inference variable T has incompatible bounds
+    equality constraints: org.springframework.samples.petclinic.model.Specialty
+    upper bounds: Specialty,java.lang.Object
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/CatalogRestControllerTest.java:[243,45] incompatible types: org.springframework.samples.petclinic.model.Specialty cannot be converted to Specialty
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/CatalogRestControllerTest.java:[274,45] incompatible types: org.springframework.samples.petclinic.model.Specialty cannot be converted to Specialty
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/OwnerRestControllerTest.java:[57,46] incompatible types: org.springframework.samples.petclinic.service.ClinicService cannot be converted to ClinicService
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/OwnerRestControllerTest.java:[77,25] incompatible types: inferred type does not conform to equality constraint(s)
+    inferred: java.lang.Object
+    equality constraints(s): Owner
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/OwnerRestControllerTest.java:[95,25] incompatible types: inferred type does not conform to equality constraint(s)
+    inferred: java.lang.Object
+    equality constraints(s): Owner
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/OwnerRestControllerTest.java:[117,37] incompatible types: inferred type does not conform to equality constraint(s)
+    inferred: java.lang.Object
+    equality constraints(s): Owner
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/OwnerRestControllerTest.java:[127,41] incompatible types: org.springframework.data.domain.Page<org.springframework.samples.petclinic.model.Owner> cannot be converted to org.springframework.data.domain.Page<Owner>
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/OwnerRestControllerTest.java:[158,37] incompatible types: org.springframework.samples.petclinic.model.Owner cannot be converted to Owner
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/OwnerRestControllerTest.java:[178,37] incompatible types: inference variable T has incompatible bounds
+    equality constraints: org.springframework.samples.petclinic.model.Owner
+    upper bounds: Owner,java.lang.Object
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/OwnerRestControllerTest.java:[188,37] incompatible types: org.springframework.samples.petclinic.model.Owner cannot be converted to Owner
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/OwnerRestControllerTest.java:[220,37] incompatible types: org.springframework.samples.petclinic.model.Owner cannot be converted to Owner
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/OwnerRestControllerTest.java:[284,33] incompatible types: org.springframework.samples.petclinic.model.Pet cannot be converted to Pet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/OwnerRestControllerTest.java:[356,37] incompatible types: org.springframework.samples.petclinic.model.Visit cannot be converted to Visit
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/OwnerRestControllerTest.java:[379,35] incompatible types: inference variable T has incompatible bounds
+    equality constraints: org.springframework.samples.petclinic.model.Pet
+    upper bounds: Pet,java.lang.Object
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/OwnerRestControllerTest.java:[392,35] incompatible types: inference variable T has incompatible bounds
+    equality constraints: org.springframework.samples.petclinic.model.Pet
+    upper bounds: Pet,java.lang.Object
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/OwnerRestControllerTest.java:[403,33] incompatible types: org.springframework.samples.petclinic.model.Pet cannot be converted to Pet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/PetRestControllerTest.java:[35,44] incompatible types: org.springframework.samples.petclinic.service.ClinicService cannot be converted to ClinicService
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/PetRestControllerTest.java:[44,33] incompatible types: org.springframework.samples.petclinic.model.Pet cannot be converted to Pet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/PetRestControllerTest.java:[72,23] incompatible types: inferred type does not conform to equality constraint(s)
+    inferred: java.lang.Object
+    equality constraints(s): Pet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/PetRestControllerTest.java:[86,23] incompatible types: inferred type does not conform to equality constraint(s)
+    inferred: java.lang.Object
+    equality constraints(s): Pet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/PetRestControllerTest.java:[116,33] incompatible types: org.springframework.samples.petclinic.model.Pet cannot be converted to Pet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/UserRestControllerTest.java:[27,22] cannot access UserService
+  class file for UserService not found
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/UserRestControllerTest.java:[37,35] incompatible types: org.springframework.samples.petclinic.model.User cannot be converted to User
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/VetRestControllerTest.java:[38,44] incompatible types: org.springframework.samples.petclinic.service.ClinicService cannot be converted to ClinicService
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/VetRestControllerTest.java:[47,23] incompatible types: inferred type does not conform to equality constraint(s)
+    inferred: java.lang.Object
+    equality constraints(s): Vet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/VetRestControllerTest.java:[61,23] incompatible types: inferred type does not conform to equality constraint(s)
+    inferred: java.lang.Object
+    equality constraints(s): Vet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/VetRestControllerTest.java:[76,33] incompatible types: org.springframework.samples.petclinic.model.Vet cannot be converted to Vet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/VetRestControllerTest.java:[96,35] incompatible types: inference variable T has incompatible bounds
+    equality constraints: org.springframework.samples.petclinic.model.Vet
+    upper bounds: Vet,java.lang.Object
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/VetRestControllerTest.java:[106,33] incompatible types: org.springframework.samples.petclinic.model.Vet cannot be converted to Vet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/VetRestControllerTest.java:[131,33] incompatible types: org.springframework.samples.petclinic.model.Vet cannot be converted to Vet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/VetRestControllerTest.java:[165,33] incompatible types: org.springframework.samples.petclinic.model.Vet cannot be converted to Vet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/VetRestControllerTest.java:[187,33] incompatible types: org.springframework.samples.petclinic.model.Vet cannot be converted to Vet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/VisitRestControllerTest.java:[34,46] incompatible types: org.springframework.samples.petclinic.service.ClinicService cannot be converted to ClinicService
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/VisitRestControllerTest.java:[43,25] incompatible types: inferred type does not conform to equality constraint(s)
+    inferred: java.lang.Object
+    equality constraints(s): Visit
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/VisitRestControllerTest.java:[57,25] incompatible types: inferred type does not conform to equality constraint(s)
+    inferred: java.lang.Object
+    equality constraints(s): Visit
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/VisitRestControllerTest.java:[72,37] incompatible types: org.springframework.samples.petclinic.model.Visit cannot be converted to Visit
+[INFO] 100 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  25.446 s
+[INFO] Finished at: 2026-12-15T06:01:35+07:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.14.1:testCompile (default-testCompile) on project spring-petclinic-rest: Compilation failure: Compilation failure: 
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperSuspectedBugTest.java:[41,43] cannot access Owner
+[ERROR]   class file for Owner not found
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperSuspectedBugTest.java:[56,37] cannot access Pet
+[ERROR]   class file for Pet not found
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperSuspectedBugTest.java:[69,37] cannot access Vet
+[ERROR]   class file for Vet not found
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[71,47] incompatible types: org.springframework.samples.petclinic.model.Owner cannot be converted to Owner
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[72,48] incompatible types: Owner cannot be converted to org.springframework.samples.petclinic.model.Owner
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[101,42] incompatible types: Owner cannot be converted to org.springframework.samples.petclinic.model.Owner
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[119,36] incompatible types: inferred type does not conform to equality constraint(s)
+[ERROR]     inferred: java.lang.Object
+[ERROR]     equality constraints(s): Owner
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[120,59] incompatible types: cannot infer type arguments for org.springframework.data.domain.PageImpl<>
+[ERROR]     reason: inference variable T has incompatible bounds
+[ERROR]       equality constraints: Owner,E
+[ERROR]       lower bounds: org.springframework.samples.petclinic.model.Owner
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[140,34] incompatible types: Pet cannot be converted to org.springframework.samples.petclinic.model.Pet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[141,47] incompatible types: org.springframework.samples.petclinic.model.Pet cannot be converted to Pet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[151,29] incompatible types: inferred type does not conform to equality constraint(s)
+[ERROR]     inferred: java.lang.Object
+[ERROR]     equality constraints(s): Pet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[164,34] incompatible types: Pet cannot be converted to org.springframework.samples.petclinic.model.Pet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[165,47] incompatible types: org.springframework.samples.petclinic.model.Pet cannot be converted to Pet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[183,34] incompatible types: Pet cannot be converted to org.springframework.samples.petclinic.model.Pet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[199,47] cannot access PetType
+[ERROR]   class file for PetType not found
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[200,49] incompatible types: PetType cannot be converted to org.springframework.samples.petclinic.model.PetType
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[201,59] incompatible types: org.springframework.samples.petclinic.model.PetType cannot be converted to PetType
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[202,68] incompatible types: org.springframework.samples.petclinic.model.PetType cannot be converted to PetType
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[203,53] incompatible types: PetType cannot be converted to org.springframework.samples.petclinic.model.PetType
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[213,38] incompatible types: inference variable E has incompatible bounds
+[ERROR]     equality constraints: PetType
+[ERROR]     lower bounds: org.springframework.samples.petclinic.model.PetType
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[214,34] incompatible types: inference variable E has incompatible bounds
+[ERROR]     equality constraints: PetType
+[ERROR]     lower bounds: org.springframework.samples.petclinic.model.PetType
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[227,55] cannot access Specialty
+[ERROR]   class file for Specialty not found
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[228,65] incompatible types: org.springframework.samples.petclinic.model.Specialty cannot be converted to Specialty
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[234,40] incompatible types: inference variable E has incompatible bounds
+[ERROR]     equality constraints: Specialty
+[ERROR]     lower bounds: org.springframework.samples.petclinic.model.Specialty
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[236,35] incompatible types: inferred type does not conform to equality constraint(s)
+[ERROR]     inferred: java.lang.Object
+[ERROR]     equality constraints(s): Specialty
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[251,33] cannot access User
+[ERROR]   class file for User not found
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[252,40] incompatible types: User cannot be converted to org.springframework.samples.petclinic.model.User
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[263,46] incompatible types: User cannot be converted to org.springframework.samples.petclinic.model.User
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[266,41] cannot access Role
+[ERROR]   class file for Role not found
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[268,31] incompatible types: inferred type does not conform to equality constraint(s)
+[ERROR]     inferred: java.lang.Object
+[ERROR]     equality constraints(s): Role
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[284,41] incompatible types: org.springframework.samples.petclinic.model.Vet cannot be converted to Vet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[285,40] incompatible types: Vet cannot be converted to org.springframework.samples.petclinic.model.Vet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[286,42] incompatible types: Vet cannot be converted to org.springframework.samples.petclinic.model.Vet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[302,34] incompatible types: inference variable E has incompatible bounds
+[ERROR]     equality constraints: Vet
+[ERROR]     lower bounds: org.springframework.samples.petclinic.model.Vet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[313,42] cannot access Visit
+[ERROR]   class file for Visit not found
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[314,53] incompatible types: org.springframework.samples.petclinic.model.Visit cannot be converted to Visit
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[315,50] incompatible types: Visit cannot be converted to org.springframework.samples.petclinic.model.Visit
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[330,36] incompatible types: inference variable E has incompatible bounds
+[ERROR]     equality constraints: Visit
+[ERROR]     lower bounds: org.springframework.samples.petclinic.model.Visit
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[331,31] incompatible types: inferred type does not conform to equality constraint(s)
+[ERROR]     inferred: java.lang.Object
+[ERROR]     equality constraints(s): Visit
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[338,46] incompatible types: Owner cannot be converted to org.springframework.samples.petclinic.model.Owner
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[346,31] incompatible types: inferred type does not conform to equality constraint(s)
+[ERROR]     inferred: java.lang.Object
+[ERROR]     equality constraints(s): Owner
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[357,53] incompatible types: org.springframework.samples.petclinic.model.Pet cannot be converted to Pet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[369,29] incompatible types: inferred type does not conform to equality constraint(s)
+[ERROR]     inferred: java.lang.Object
+[ERROR]     equality constraints(s): Pet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[371,29] incompatible types: inferred type does not conform to equality constraint(s)
+[ERROR]     inferred: java.lang.Object
+[ERROR]     equality constraints(s): PetType
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[387,33] incompatible types: inferred type does not conform to equality constraint(s)
+[ERROR]     inferred: java.lang.Object
+[ERROR]     equality constraints(s): PetType
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[398,35] incompatible types: inferred type does not conform to equality constraint(s)
+[ERROR]     inferred: java.lang.Object
+[ERROR]     equality constraints(s): Specialty
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[410,38] incompatible types: User cannot be converted to org.springframework.samples.petclinic.model.User
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[411,50] incompatible types: org.springframework.samples.petclinic.model.User cannot be converted to User
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[422,30] incompatible types: inferred type does not conform to equality constraint(s)
+[ERROR]     inferred: java.lang.Object
+[ERROR]     equality constraints(s): Role
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[436,29] incompatible types: inferred type does not conform to equality constraint(s)
+[ERROR]     inferred: java.lang.Object
+[ERROR]     equality constraints(s): Vet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[445,47] incompatible types: org.springframework.samples.petclinic.model.Visit cannot be converted to Visit
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/mapper/MapperTest.java:[451,31] incompatible types: inferred type does not conform to equality constraint(s)
+[ERROR]     inferred: java.lang.Object
+[ERROR]     equality constraints(s): Visit
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/CatalogRestControllerTest.java:[39,29] cannot access ClinicService
+[ERROR]   class file for ClinicService not found
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/CatalogRestControllerTest.java:[40,59] incompatible types: org.springframework.samples.petclinic.service.ClinicService cannot be converted to ClinicService
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/CatalogRestControllerTest.java:[49,27] incompatible types: inferred type does not conform to equality constraint(s)
+[ERROR]     inferred: java.lang.Object
+[ERROR]     equality constraints(s): PetType
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/CatalogRestControllerTest.java:[63,27] incompatible types: inferred type does not conform to equality constraint(s)
+[ERROR]     inferred: java.lang.Object
+[ERROR]     equality constraints(s): PetType
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/CatalogRestControllerTest.java:[78,41] incompatible types: org.springframework.samples.petclinic.model.PetType cannot be converted to PetType
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/CatalogRestControllerTest.java:[98,39] incompatible types: inference variable T has incompatible bounds
+[ERROR]     equality constraints: org.springframework.samples.petclinic.model.PetType
+[ERROR]     upper bounds: PetType,java.lang.Object
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/CatalogRestControllerTest.java:[108,41] incompatible types: org.springframework.samples.petclinic.model.PetType cannot be converted to PetType
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/CatalogRestControllerTest.java:[139,41] incompatible types: org.springframework.samples.petclinic.model.PetType cannot be converted to PetType
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/CatalogRestControllerTest.java:[184,29] incompatible types: inferred type does not conform to equality constraint(s)
+[ERROR]     inferred: java.lang.Object
+[ERROR]     equality constraints(s): Specialty
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/CatalogRestControllerTest.java:[198,29] incompatible types: inferred type does not conform to equality constraint(s)
+[ERROR]     inferred: java.lang.Object
+[ERROR]     equality constraints(s): Specialty
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/CatalogRestControllerTest.java:[213,45] incompatible types: org.springframework.samples.petclinic.model.Specialty cannot be converted to Specialty
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/CatalogRestControllerTest.java:[233,41] incompatible types: inference variable T has incompatible bounds
+[ERROR]     equality constraints: org.springframework.samples.petclinic.model.Specialty
+[ERROR]     upper bounds: Specialty,java.lang.Object
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/CatalogRestControllerTest.java:[243,45] incompatible types: org.springframework.samples.petclinic.model.Specialty cannot be converted to Specialty
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/CatalogRestControllerTest.java:[274,45] incompatible types: org.springframework.samples.petclinic.model.Specialty cannot be converted to Specialty
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/OwnerRestControllerTest.java:[57,46] incompatible types: org.springframework.samples.petclinic.service.ClinicService cannot be converted to ClinicService
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/OwnerRestControllerTest.java:[77,25] incompatible types: inferred type does not conform to equality constraint(s)
+[ERROR]     inferred: java.lang.Object
+[ERROR]     equality constraints(s): Owner
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/OwnerRestControllerTest.java:[95,25] incompatible types: inferred type does not conform to equality constraint(s)
+[ERROR]     inferred: java.lang.Object
+[ERROR]     equality constraints(s): Owner
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/OwnerRestControllerTest.java:[117,37] incompatible types: inferred type does not conform to equality constraint(s)
+[ERROR]     inferred: java.lang.Object
+[ERROR]     equality constraints(s): Owner
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/OwnerRestControllerTest.java:[127,41] incompatible types: org.springframework.data.domain.Page<org.springframework.samples.petclinic.model.Owner> cannot be converted to org.springframework.data.domain.Page<Owner>
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/OwnerRestControllerTest.java:[158,37] incompatible types: org.springframework.samples.petclinic.model.Owner cannot be converted to Owner
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/OwnerRestControllerTest.java:[178,37] incompatible types: inference variable T has incompatible bounds
+[ERROR]     equality constraints: org.springframework.samples.petclinic.model.Owner
+[ERROR]     upper bounds: Owner,java.lang.Object
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/OwnerRestControllerTest.java:[188,37] incompatible types: org.springframework.samples.petclinic.model.Owner cannot be converted to Owner
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/OwnerRestControllerTest.java:[220,37] incompatible types: org.springframework.samples.petclinic.model.Owner cannot be converted to Owner
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/OwnerRestControllerTest.java:[284,33] incompatible types: org.springframework.samples.petclinic.model.Pet cannot be converted to Pet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/OwnerRestControllerTest.java:[356,37] incompatible types: org.springframework.samples.petclinic.model.Visit cannot be converted to Visit
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/OwnerRestControllerTest.java:[379,35] incompatible types: inference variable T has incompatible bounds
+[ERROR]     equality constraints: org.springframework.samples.petclinic.model.Pet
+[ERROR]     upper bounds: Pet,java.lang.Object
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/OwnerRestControllerTest.java:[392,35] incompatible types: inference variable T has incompatible bounds
+[ERROR]     equality constraints: org.springframework.samples.petclinic.model.Pet
+[ERROR]     upper bounds: Pet,java.lang.Object
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/OwnerRestControllerTest.java:[403,33] incompatible types: org.springframework.samples.petclinic.model.Pet cannot be converted to Pet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/PetRestControllerTest.java:[35,44] incompatible types: org.springframework.samples.petclinic.service.ClinicService cannot be converted to ClinicService
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/PetRestControllerTest.java:[44,33] incompatible types: org.springframework.samples.petclinic.model.Pet cannot be converted to Pet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/PetRestControllerTest.java:[72,23] incompatible types: inferred type does not conform to equality constraint(s)
+[ERROR]     inferred: java.lang.Object
+[ERROR]     equality constraints(s): Pet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/PetRestControllerTest.java:[86,23] incompatible types: inferred type does not conform to equality constraint(s)
+[ERROR]     inferred: java.lang.Object
+[ERROR]     equality constraints(s): Pet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/PetRestControllerTest.java:[116,33] incompatible types: org.springframework.samples.petclinic.model.Pet cannot be converted to Pet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/UserRestControllerTest.java:[27,22] cannot access UserService
+[ERROR]   class file for UserService not found
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/UserRestControllerTest.java:[37,35] incompatible types: org.springframework.samples.petclinic.model.User cannot be converted to User
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/VetRestControllerTest.java:[38,44] incompatible types: org.springframework.samples.petclinic.service.ClinicService cannot be converted to ClinicService
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/VetRestControllerTest.java:[47,23] incompatible types: inferred type does not conform to equality constraint(s)
+[ERROR]     inferred: java.lang.Object
+[ERROR]     equality constraints(s): Vet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/VetRestControllerTest.java:[61,23] incompatible types: inferred type does not conform to equality constraint(s)
+[ERROR]     inferred: java.lang.Object
+[ERROR]     equality constraints(s): Vet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/VetRestControllerTest.java:[76,33] incompatible types: org.springframework.samples.petclinic.model.Vet cannot be converted to Vet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/VetRestControllerTest.java:[96,35] incompatible types: inference variable T has incompatible bounds
+[ERROR]     equality constraints: org.springframework.samples.petclinic.model.Vet
+[ERROR]     upper bounds: Vet,java.lang.Object
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/VetRestControllerTest.java:[106,33] incompatible types: org.springframework.samples.petclinic.model.Vet cannot be converted to Vet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/VetRestControllerTest.java:[131,33] incompatible types: org.springframework.samples.petclinic.model.Vet cannot be converted to Vet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/VetRestControllerTest.java:[165,33] incompatible types: org.springframework.samples.petclinic.model.Vet cannot be converted to Vet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/VetRestControllerTest.java:[187,33] incompatible types: org.springframework.samples.petclinic.model.Vet cannot be converted to Vet
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/VisitRestControllerTest.java:[34,46] incompatible types: org.springframework.samples.petclinic.service.ClinicService cannot be converted to ClinicService
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/VisitRestControllerTest.java:[43,25] incompatible types: inferred type does not conform to equality constraint(s)
+[ERROR]     inferred: java.lang.Object
+[ERROR]     equality constraints(s): Visit
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/VisitRestControllerTest.java:[57,25] incompatible types: inferred type does not conform to equality constraint(s)
+[ERROR]     inferred: java.lang.Object
+[ERROR]     equality constraints(s): Visit
+[ERROR] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/petclinic_run1/src/test/java/org/springframework/samples/petclinic/rest/controller/VisitRestControllerTest.java:[72,37] incompatible types: org.springframework.samples.petclinic.model.Visit cannot be converted to Visit
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
