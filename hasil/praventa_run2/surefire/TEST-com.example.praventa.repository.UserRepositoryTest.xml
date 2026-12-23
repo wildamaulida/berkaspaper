@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.example.praventa.repository.UserRepositoryTest" time="0.949" tests="18" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="26"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\praventa_run2\target\test-classes;D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\praventa_run2\target\classes;C:\Users\wilda\.m2\repository\org\openjfx\javafx-controls\17.0.6\javafx-controls-17.0.6.jar;C:\Users\wilda\.m2\repository\org\openjfx\javafx-controls\17.0.6\javafx-controls-17.0.6-win.jar;C:\Users\wilda\.m2\repository\org\openjfx\javafx-fxml\17.0.6\javafx-fxml-17.0.6.jar;C:\Users\wilda\.m2\repository\org\openjfx\javafx-fxml\17.0.6\javafx-fxml-17.0.6-win.jar;C:\Users\wilda\.m2\repository\org\openjfx\javafx-graphics\17.0.6\javafx-graphics-17.0.6.jar;C:\Users\wilda\.m2\repository\org\openjfx\javafx-graphics\17.0.6\javafx-graphics-17.0.6-win.jar;C:\Users\wilda\.m2\repository\org\openjfx\javafx-base\17.0.6\javafx-base-17.0.6.jar;C:\Users\wilda\.m2\repository\org\openjfx\javafx-base\17.0.6\javafx-base-17.0.6-win.jar;C:\Users\wilda\.m2\repository\org\openjfx\javafx-swing\17.0.6\javafx-swing-17.0.6.jar;C:\Users\wilda\.m2\repository\org\openjfx\javafx-swing\17.0.6\javafx-swing-17.0.6-win.jar;C:\Users\wilda\.m2\repository\org\openjfx\javafx-web\17.0.6\javafx-web-17.0.6.jar;C:\Users\wilda\.m2\repository\org\openjfx\javafx-web\17.0.6\javafx-web-17.0.6-win.jar;C:\Users\wilda\.m2\repository\org\openjfx\javafx-media\17.0.6\javafx-media-17.0.6.jar;C:\Users\wilda\.m2\repository\org\openjfx\javafx-media\17.0.6\javafx-media-17.0.6-win.jar;C:\Users\wilda\.m2\repository\com\mysql\mysql-connector-j\8.0.33\mysql-connector-j-8.0.33.jar;C:\Users\wilda\.m2\repository\com\google\protobuf\protobuf-java\3.21.9\protobuf-java-3.21.9.jar;C:\Users\wilda\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\4.0.0\jakarta.xml.bind-api-4.0.0.jar;C:\Users\wilda\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.0\jakarta.activation-api-2.1.0.jar;C:\Users\wilda\.m2\repository\org\glassfish\jaxb\jaxb-runtime\4.0.2\jaxb-runtime-4.0.2.jar;C:\Users\wilda\.m2\repository\org\glassfish\jaxb\jaxb-core\4.0.2\jaxb-core-4.0.2.jar;C:\Users\wilda\.m2\repository\org\eclipse\angus\angus-activation\2.0.0\angus-activation-2.0.0.jar;C:\Users\wilda\.m2\repository\org\glassfish\jaxb\txw2\4.0.2\txw2-4.0.2.jar;C:\Users\wilda\.m2\repository\com\sun\istack\istack-commons-runtime\4.1.1\istack-commons-runtime-4.1.1.jar;C:\Users\wilda\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\wilda\.m2\repository\com\itextpdf\itextpdf\5.5.13.2\itextpdf-5.5.13.2.jar;C:\Users\wilda\.m2\repository\org\junit\jupiter\junit-jupiter\5.11.4\junit-jupiter-5.11.4.jar;C:\Users\wilda\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.11.4\junit-jupiter-api-5.11.4.jar;C:\Users\wilda\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\wilda\.m2\repository\org\junit\platform\junit-platform-commons\1.11.4\junit-platform-commons-1.11.4.jar;C:\Users\wilda\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\wilda\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.11.4\junit-jupiter-params-5.11.4.jar;C:\Users\wilda\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.11.4\junit-jupiter-engine-5.11.4.jar;C:\Users\wilda\.m2\repository\org\junit\platform\junit-platform-engine\1.11.4\junit-platform-engine-1.11.4.jar;C:\Users\wilda\.m2\repository\org\assertj\assertj-core\3.27.7\assertj-core-3.27.7.jar;C:\Users\wilda\.m2\repository\net\bytebuddy\byte-buddy\1.18.3\byte-buddy-1.18.3.jar;C:\Users\wilda\.m2\repository\org\mockito\mockito-core\5.20.0\mockito-core-5.20.0.jar;C:\Users\wilda\.m2\repository\net\bytebuddy\byte-buddy-agent\1.17.7\byte-buddy-agent-1.17.7.jar;C:\Users\wilda\.m2\repository\org\objenesis\objenesis\3.3\objenesis-3.3.jar;C:\Users\wilda\.m2\repository\org\mockito\mockito-junit-jupiter\5.20.0\mockito-junit-jupiter-5.20.0.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Jakarta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="26"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-26.0.2\bin"/>
+    <property name="sun.java.command" value="C:\Users\wilda\AppData\Local\Temp\surefire4244221188585387419\surefirebooter-20261222214935547_3.jar C:\Users\wilda\AppData\Local\Temp\surefire4244221188585387419 2026-12-22T21-49-35_163-jvmRun1 surefire-20261222214935547_1tmp surefire_0-20261222214935547_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\praventa_run2\target\test-classes;D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\praventa_run2\target\classes;C:\Users\wilda\.m2\repository\org\openjfx\javafx-controls\17.0.6\javafx-controls-17.0.6.jar;C:\Users\wilda\.m2\repository\org\openjfx\javafx-controls\17.0.6\javafx-controls-17.0.6-win.jar;C:\Users\wilda\.m2\repository\org\openjfx\javafx-fxml\17.0.6\javafx-fxml-17.0.6.jar;C:\Users\wilda\.m2\repository\org\openjfx\javafx-fxml\17.0.6\javafx-fxml-17.0.6-win.jar;C:\Users\wilda\.m2\repository\org\openjfx\javafx-graphics\17.0.6\javafx-graphics-17.0.6.jar;C:\Users\wilda\.m2\repository\org\openjfx\javafx-graphics\17.0.6\javafx-graphics-17.0.6-win.jar;C:\Users\wilda\.m2\repository\org\openjfx\javafx-base\17.0.6\javafx-base-17.0.6.jar;C:\Users\wilda\.m2\repository\org\openjfx\javafx-base\17.0.6\javafx-base-17.0.6-win.jar;C:\Users\wilda\.m2\repository\org\openjfx\javafx-swing\17.0.6\javafx-swing-17.0.6.jar;C:\Users\wilda\.m2\repository\org\openjfx\javafx-swing\17.0.6\javafx-swing-17.0.6-win.jar;C:\Users\wilda\.m2\repository\org\openjfx\javafx-web\17.0.6\javafx-web-17.0.6.jar;C:\Users\wilda\.m2\repository\org\openjfx\javafx-web\17.0.6\javafx-web-17.0.6-win.jar;C:\Users\wilda\.m2\repository\org\openjfx\javafx-media\17.0.6\javafx-media-17.0.6.jar;C:\Users\wilda\.m2\repository\org\openjfx\javafx-media\17.0.6\javafx-media-17.0.6-win.jar;C:\Users\wilda\.m2\repository\com\mysql\mysql-connector-j\8.0.33\mysql-connector-j-8.0.33.jar;C:\Users\wilda\.m2\repository\com\google\protobuf\protobuf-java\3.21.9\protobuf-java-3.21.9.jar;C:\Users\wilda\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\4.0.0\jakarta.xml.bind-api-4.0.0.jar;C:\Users\wilda\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.0\jakarta.activation-api-2.1.0.jar;C:\Users\wilda\.m2\repository\org\glassfish\jaxb\jaxb-runtime\4.0.2\jaxb-runtime-4.0.2.jar;C:\Users\wilda\.m2\repository\org\glassfish\jaxb\jaxb-core\4.0.2\jaxb-core-4.0.2.jar;C:\Users\wilda\.m2\repository\org\eclipse\angus\angus-activation\2.0.0\angus-activation-2.0.0.jar;C:\Users\wilda\.m2\repository\org\glassfish\jaxb\txw2\4.0.2\txw2-4.0.2.jar;C:\Users\wilda\.m2\repository\com\sun\istack\istack-commons-runtime\4.1.1\istack-commons-runtime-4.1.1.jar;C:\Users\wilda\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\wilda\.m2\repository\com\itextpdf\itextpdf\5.5.13.2\itextpdf-5.5.13.2.jar;C:\Users\wilda\.m2\repository\org\junit\jupiter\junit-jupiter\5.11.4\junit-jupiter-5.11.4.jar;C:\Users\wilda\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.11.4\junit-jupiter-api-5.11.4.jar;C:\Users\wilda\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\wilda\.m2\repository\org\junit\platform\junit-platform-commons\1.11.4\junit-platform-commons-1.11.4.jar;C:\Users\wilda\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\wilda\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.11.4\junit-jupiter-params-5.11.4.jar;C:\Users\wilda\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.11.4\junit-jupiter-engine-5.11.4.jar;C:\Users\wilda\.m2\repository\org\junit\platform\junit-platform-engine\1.11.4\junit-platform-engine-1.11.4.jar;C:\Users\wilda\.m2\repository\org\assertj\assertj-core\3.27.7\assertj-core-3.27.7.jar;C:\Users\wilda\.m2\repository\net\bytebuddy\byte-buddy\1.18.3\byte-buddy-1.18.3.jar;C:\Users\wilda\.m2\repository\org\mockito\mockito-core\5.20.0\mockito-core-5.20.0.jar;C:\Users\wilda\.m2\repository\net\bytebuddy\byte-buddy-agent\1.17.7\byte-buddy-agent-1.17.7.jar;C:\Users\wilda\.m2\repository\org\objenesis\objenesis\3.3\objenesis-3.3.jar;C:\Users\wilda\.m2\repository\org\mockito\mockito-junit-jupiter\5.20.0\mockito-junit-jupiter-5.20.0.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\wilda"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-07-21"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-26.0.2"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\praventa_run2"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\wilda\AppData\Local\Temp\surefire4244221188585387419\surefirebooter-20261222214935547_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="26.0.2+10-55"/>
+    <property name="user.name" value="wilda"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\wilda\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\wilda\AppData\Local\Temp\"/>
+    <property name="java.version" value="26.0.2"/>
+    <property name="user.dir" value="D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\praventa_run2"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-26.0.2\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Microsoft\jdk-11.0.32.101-hotspot\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Program Files\PlasticSCM5\server;C:\Program Files\PlasticSCM5\client;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\Microsoft\jdk-11.0.32.101-hotspot\\bin;;C:\ProgramData\chocolatey\bin;C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.16\bin;C:\Users\wilda\AppData\Local\Microsoft\WindowsApps;C:\Users\wilda\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\wilda\AppData\Roaming\npm;C:\Users\wilda\AppData\Local\Programs\Antigravity\bin;D:\wilda\flutter\bin;C:\Users\wilda\AppData\Local\Programs\Antigravity IDE\bin;C:\Users\wilda\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;C:\Users\wilda\AppData\Local\Microsoft\WinGet\Packages\BurntSushi.ripgrep.MSVC_Microsoft.Winget.Source_8wekyb3d8bbwe\ripgrep-15.2.0-x86_64-pc-windows-msvc;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="26.0.2+10-55"/>
+    <property name="stdin.encoding" value="Cp1252"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="70.0"/>
+    <property name="maven.test.failure.ignore" value="true"/>
+  </properties>
+  <testcase name="shouldSaveSingleUserByReplacingExistingRecord" classname="com.example.praventa.repository.UserRepositoryTest" time="0.188">
+    <system-out><![CDATA[✅ Data berhasil disimpan ke user.xml
+]]></system-out>
+  </testcase>
+  <testcase name="shouldReturnFalseWhenUsersPathCannotBeWritten" classname="com.example.praventa.repository.UserRepositoryTest" time="0.035"/>
+  <testcase name="shouldAllowRepositoryConstruction" classname="com.example.praventa.repository.UserRepositoryTest" time="0.011"/>
+  <testcase name="shouldIgnoreNullUserWhenSavingSingleUser" classname="com.example.praventa.repository.UserRepositoryTest" time="0.099">
+    <system-out><![CDATA[✅ Data berhasil disimpan ke user.xml
+]]></system-out>
+  </testcase>
+  <testcase name="shouldRejectDuplicateEmailIgnoringCase" classname="com.example.praventa.repository.UserRepositoryTest" time="0.078">
+    <system-out><![CDATA[✅ Data berhasil disimpan ke user.xml
+]]></system-out>
+  </testcase>
+  <testcase name="shouldHandleFailureWhenSavingSingleUserToDirectoryPath" classname="com.example.praventa.repository.UserRepositoryTest" time="0.025"/>
+  <testcase name="shouldLeaveAllProfileFieldsUnchangedWhenUpdateValuesAreNull" classname="com.example.praventa.repository.UserRepositoryTest" time="0.096">
+    <system-out><![CDATA[✅ Data berhasil disimpan ke user.xml
+]]></system-out>
+  </testcase>
+  <testcase name="shouldRejectDuplicateUsernameIgnoringCase" classname="com.example.praventa.repository.UserRepositoryTest" time="0.043">
+    <system-out><![CDATA[✅ Data berhasil disimpan ke user.xml
+]]></system-out>
+  </testcase>
+  <testcase name="shouldReturnEmptyResultsWhenUsersXmlIsMalformed" classname="com.example.praventa.repository.UserRepositoryTest" time="0.046"/>
+  <testcase name="shouldUpdateOnlyNonNullProfileFieldsForMatchingId" classname="com.example.praventa.repository.UserRepositoryTest" time="0.049">
+    <system-out><![CDATA[✅ Data berhasil disimpan ke user.xml
+]]></system-out>
+  </testcase>
+  <testcase name="shouldFindUserOnlyWhenBothCredentialsMatch" classname="com.example.praventa.repository.UserRepositoryTest" time="0.055">
+    <system-out><![CDATA[✅ Data berhasil disimpan ke user.xml
+]]></system-out>
+  </testcase>
+  <testcase name="shouldSaveAndLoadUsersThroughXml" classname="com.example.praventa.repository.UserRepositoryTest" time="0.033"/>
+  <testcase name="shouldReturnFalseWhenRegisterCannotWriteUsersFile" classname="com.example.praventa.repository.UserRepositoryTest" time="0.026"/>
+  <testcase name="shouldReturnFalseWhenUpdatingUnknownUser" classname="com.example.praventa.repository.UserRepositoryTest" time="0.028">
+    <system-out><![CDATA[✅ Data berhasil disimpan ke user.xml
+]]></system-out>
+  </testcase>
+  <testcase name="shouldReturnFalseWhenUpdatingWithNullUser" classname="com.example.praventa.repository.UserRepositoryTest" time="0.026">
+    <system-out><![CDATA[✅ Data berhasil disimpan ke user.xml
+]]></system-out>
+  </testcase>
+  <testcase name="shouldReturnEmptyResultsWhenUsersFileDoesNotExist" classname="com.example.praventa.repository.UserRepositoryTest" time="0.007"/>
+  <testcase name="shouldRegisterUserWithNextIdAndDefaultPersonalData" classname="com.example.praventa.repository.UserRepositoryTest" time="0.057">
+    <system-out><![CDATA[✅ Data berhasil disimpan ke user.xml
+✅ Data berhasil disimpan ke user.xml
+]]></system-out>
+  </testcase>
+  <testcase name="shouldKeepProvidedPersonalDataWhenRegistering" classname="com.example.praventa.repository.UserRepositoryTest" time="0.027">
+    <system-out><![CDATA[✅ Data berhasil disimpan ke user.xml
+]]></system-out>
+  </testcase>
+</testsuite>

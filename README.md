@@ -16,6 +16,18 @@ Proyek yang dipakai:
 
 Run dijalankan pada 15–16 Desember 2026.
 
+## Data tambahan untuk tugas akhir
+
+Data di atas dipakai untuk naskah artikel. Folder berikut ditambahkan untuk tugas akhir, dengan run pada 22–23 Desember 2026:
+
+| Label | Keterangan |
+|---|---|
+| `petclinic_int_run1`–`run3` | Test integrasi hasil Copilot untuk spring-petclinic-rest, dengan `prompt/prompt-petclinic-integrasi.md` |
+| `kidney_run1`–`run3`, `praventa_run1`–`run3` | Unit test hasil Copilot untuk dua proyek mahasiswa, dengan `prompt/prompt-mahasiswa.md` |
+| `praventa_junior` | Unit test yang ditulis junior developer untuk Praventa (identitas dianonimkan) |
+
+`_analisis/analisis_mahasiswa.py` membandingkan junior developer dengan Copilot. Kode sumber kedua proyek mahasiswa tidak disertakan.
+
 ## Isi repositori
 
 | Berkas / folder | Isi |

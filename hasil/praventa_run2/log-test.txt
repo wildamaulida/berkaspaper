@@ -1,0 +1,100 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< penelitian.praventa:praventa >--------------------
+[INFO] Building praventa 1.0-penelitian
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[WARNING] 6 problems were encountered while building the effective model for org.openjfx:javafx-controls:jar:17.0.6 during dependency collection step for project (use -X to see details)
+[WARNING] The artifact mysql:mysql-connector-java:jar:8.0.33 has been relocated to com.mysql:mysql-connector-j:jar:8.0.33: MySQL Connector/J artifacts moved to reverse-DNS compliant Maven 2+ coordinates.
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ praventa ---
+[INFO] Deleting D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\praventa_run2\target
+[INFO] 
+[INFO] --- jacoco:0.8.16:prepare-agent (prepare-agent) @ praventa ---
+[INFO] argLine set to "-javaagent:C:\\Users\\wilda\\.m2\\repository\\org\\jacoco\\org.jacoco.agent\\0.8.16\\org.jacoco.agent-0.8.16-runtime.jar=destfile=D:\\wilda\\Skripsiiii\\Rencana Project yang akan digunakan\\Claude\\eksperimen-revisi\\run\\praventa_run2\\target\\jacoco.exec,excludes=com/example/praventa/controller/**:com/example/praventa/service/**:com/example/praventa/Main*:com/example/praventa/utils/SceneUtil*:com/example/praventa/utils/Database*"
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ praventa ---
+[INFO] Copying 124 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ praventa ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 54 source files with javac [debug release 17] to target\classes
+[INFO] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/praventa_run2/src/main/java/com/example/praventa/controller/user/AnalisisController.java: D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\praventa_run2\src\main\java\com\example\praventa\controller\user\AnalisisController.java uses unchecked or unsafe operations.
+[INFO] /D:/wilda/Skripsiiii/Rencana Project yang akan digunakan/Claude/eksperimen-revisi/run/praventa_run2/src/main/java/com/example/praventa/controller/user/AnalisisController.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ praventa ---
+[INFO] skip non existing resourceDirectory D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\praventa_run2\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ praventa ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 18 source files with javac [debug release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.5.2:test (default-test) @ praventa ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.example.praventa.model.articles.ArticleListWrapperTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.218 s -- in com.example.praventa.model.articles.ArticleListWrapperTest
+[INFO] Running com.example.praventa.model.articles.ArticleTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.052 s -- in com.example.praventa.model.articles.ArticleTest
+[INFO] Running com.example.praventa.model.questionnaire.QuestionAnswerTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.158 s -- in com.example.praventa.model.questionnaire.QuestionAnswerTest
+[INFO] Running com.example.praventa.model.questionnaire.QuestionnaireResultTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 s -- in com.example.praventa.model.questionnaire.QuestionnaireResultTest
+[INFO] Running com.example.praventa.model.questionnaire.RiskAnalysisTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in com.example.praventa.model.questionnaire.RiskAnalysisTest
+[INFO] Running com.example.praventa.model.questionnaire.RiskDataTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.042 s -- in com.example.praventa.model.questionnaire.RiskDataTest
+[INFO] Running com.example.praventa.model.users.BodyMetricsTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.033 s -- in com.example.praventa.model.users.BodyMetricsTest
+[INFO] Running com.example.praventa.model.users.FamilyDiseaseHistoryTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.023 s -- in com.example.praventa.model.users.FamilyDiseaseHistoryTest
+[INFO] Running com.example.praventa.model.users.LifestyleDataTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 s -- in com.example.praventa.model.users.LifestyleDataTest
+[INFO] Running com.example.praventa.model.users.PersonalDataTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 s -- in com.example.praventa.model.users.PersonalDataTest
+[INFO] Running com.example.praventa.model.users.PersonalDiseaseTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 s -- in com.example.praventa.model.users.PersonalDiseaseTest
+[INFO] Running com.example.praventa.model.users.UserListWrapperTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.035 s -- in com.example.praventa.model.users.UserListWrapperTest
+[INFO] Running com.example.praventa.model.users.UserTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.052 s -- in com.example.praventa.model.users.UserTest
+[INFO] Running com.example.praventa.repository.ArticleRepositoryTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.900 s -- in com.example.praventa.repository.ArticleRepositoryTest
+[INFO] Running com.example.praventa.repository.UserRepositoryTest
+? Data berhasil disimpan ke user.xml
+? Data berhasil disimpan ke user.xml
+? Data berhasil disimpan ke user.xml
+? Data berhasil disimpan ke user.xml
+? Data berhasil disimpan ke user.xml
+? Data berhasil disimpan ke user.xml
+? Data berhasil disimpan ke user.xml
+? Data berhasil disimpan ke user.xml
+? Data berhasil disimpan ke user.xml
+? Data berhasil disimpan ke user.xml
+? Data berhasil disimpan ke user.xml
+? Data berhasil disimpan ke user.xml
+[INFO] Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.949 s -- in com.example.praventa.repository.UserRepositoryTest
+[INFO] Running com.example.praventa.utils.SessionTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in com.example.praventa.utils.SessionTest
+[INFO] Running com.example.praventa.utils.XmlUtilsSpikeTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.130 s -- in com.example.praventa.utils.XmlUtilsSpikeTest
+[INFO] Running com.example.praventa.utils.XmlUtilsTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.184 s -- in com.example.praventa.utils.XmlUtilsTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 85, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jacoco:0.8.16:report (report) @ praventa ---
+[INFO] Loading execution data file D:\wilda\Skripsiiii\Rencana Project yang akan digunakan\Claude\eksperimen-revisi\run\praventa_run2\target\jacoco.exec
+[INFO] Analyzed bundle 'praventa' with 17 classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  20.296 s
+[INFO] Finished at: 2026-12-22T21:49:43+07:00
+[INFO] ------------------------------------------------------------------------
