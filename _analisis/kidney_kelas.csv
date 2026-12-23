@@ -1,0 +1,17 @@
+﻿kelas,method_manual,method_copilot,line_manual,line_copilot,branch_manual,branch_copilot,ms_manual,ms_copilot
+App.DataStorage,80.0,80.0,90.0,96.7,100.0,100.0,81.2,93.8
+App.DurationAdapter,100.0,100.0,100.0,100.0,,,100.0,100.0
+App.LocalDateAdapter,100.0,100.0,100.0,100.0,,,100.0,100.0
+App.LocalTimeAdapter,100.0,100.0,100.0,100.0,,,100.0,100.0
+App.SessionManager,71.4,100.0,73.3,100.0,33.3,100.0,33.3,100.0
+App.User,100.0,100.0,100.0,100.0,100.0,100.0,91.7,100.0
+App.UserData,100.0,100.0,100.0,100.0,,,100.0,100.0
+App.UserListWrapper,100.0,100.0,100.0,100.0,,,100.0,100.0
+HasilLab.LabResult,47.8,100.0,51.1,100.0,,,45.0,100.0
+Model.CairanRecord,100.0,100.0,100.0,100.0,,,100.0,100.0
+Model.DailyCairanSummary,100.0,100.0,100.0,100.0,100.0,100.0,94.1,100.0
+Model.Kegiatan,79.2,100.0,77.8,100.0,,,100.0,100.0
+Model.MedicineReminder,100.0,100.0,100.0,100.0,,,100.0,100.0
+Service.FileAuthenticationService,100.0,100.0,80.0,100.0,100.0,100.0,75.0,100.0
+Service.UserProfileService,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0
+Service.UserService,100.0,100.0,100.0,100.0,100.0,100.0,83.3,91.7

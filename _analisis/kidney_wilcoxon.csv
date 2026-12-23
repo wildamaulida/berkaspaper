@@ -1,0 +1,5 @@
+﻿metrik,kelas_dianalisis,kelas_berbeda_N,copilot_lebih_tinggi,copilot_lebih_rendah,median_manual,median_copilot,p,keterangan
+method,16,3,3,0,100.0,100.0,,"N < 6: Wilcoxon dua sisi tidak mungkin p < 0,05, laporkan deskriptif"
+line,16,5,5,0,100.0,100.0,,"N < 6: Wilcoxon dua sisi tidak mungkin p < 0,05, laporkan deskriptif"
+branch,7,1,1,0,100.0,100.0,,"N < 6: Wilcoxon dua sisi tidak mungkin p < 0,05, laporkan deskriptif"
+ms,16,7,7,0,100.0,100.0,0.01562,p eksak

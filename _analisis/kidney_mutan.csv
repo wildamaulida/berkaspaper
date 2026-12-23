@@ -1,0 +1,132 @@
+﻿dibunuh_oleh,kelas,method,baris,mutator,deskripsi,kidney_junior,kidney_run1,kidney_run2,kidney_run3
+keduanya,App.DataStorage,ensureDirectoryExists,24,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,KILLED,SURVIVED,KILLED,KILLED
+tidak ada,App.DataStorage,loadUsers,30,VoidMethodCallMutator,removed call to App/DataStorage::ensureDirectoryExists,SURVIVED,SURVIVED,KILLED,SURVIVED
+keduanya,App.DataStorage,loadUsers,31,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,KILLED,KILLED,KILLED,KILLED
+keduanya,App.DataStorage,loadUsers,31,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,KILLED,KILLED,KILLED,KILLED
+keduanya,App.DataStorage,loadUsers,32,VoidMethodCallMutator,removed call to App/DataStorage::saveUsers,KILLED,KILLED,KILLED,KILLED
+keduanya,App.DataStorage,loadUsers,33,NullReturnValsMutator,replaced return value with null for App/DataStorage::loadUsers,KILLED,KILLED,KILLED,KILLED
+keduanya,App.DataStorage,loadUsers,40,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,KILLED,KILLED,KILLED,KILLED
+keduanya,App.DataStorage,loadUsers,41,NullReturnValsMutator,replaced return value with null for App/DataStorage::loadUsers,KILLED,KILLED,KILLED,KILLED
+keduanya,App.DataStorage,loadUsers,43,NullReturnValsMutator,replaced return value with null for App/DataStorage::loadUsers,KILLED,KILLED,KILLED,KILLED
+hanya copilot,App.DataStorage,loadUsers,45,VoidMethodCallMutator,removed call to javax/xml/bind/JAXBException::printStackTrace,SURVIVED,KILLED,KILLED,KILLED
+keduanya,App.DataStorage,loadUsers,48,NullReturnValsMutator,replaced return value with null for App/DataStorage::loadUsers,KILLED,KILLED,KILLED,KILLED
+keduanya,App.DataStorage,saveUsers,53,VoidMethodCallMutator,removed call to App/DataStorage::ensureDirectoryExists,KILLED,SURVIVED,KILLED,KILLED
+keduanya,App.DataStorage,saveUsers,57,VoidMethodCallMutator,removed call to javax/xml/bind/Marshaller::setProperty,KILLED,KILLED,KILLED,KILLED
+keduanya,App.DataStorage,saveUsers,59,VoidMethodCallMutator,removed call to App/UserListWrapper::setUsers,KILLED,KILLED,KILLED,KILLED
+keduanya,App.DataStorage,saveUsers,60,VoidMethodCallMutator,removed call to javax/xml/bind/Marshaller::marshal,KILLED,KILLED,KILLED,KILLED
+hanya copilot,App.DataStorage,saveUsers,62,VoidMethodCallMutator,removed call to javax/xml/bind/JAXBException::printStackTrace,NO_COVERAGE,KILLED,KILLED,KILLED
+keduanya,App.DurationAdapter,marshal,12,EmptyObjectReturnValsMutator,"replaced return value with """" for App/DurationAdapter::marshal",KILLED,KILLED,KILLED,KILLED
+keduanya,App.DurationAdapter,unmarshal,8,NullReturnValsMutator,replaced return value with null for App/DurationAdapter::unmarshal,KILLED,KILLED,KILLED,KILLED
+keduanya,App.LocalDateAdapter,marshal,12,EmptyObjectReturnValsMutator,"replaced return value with """" for App/LocalDateAdapter::marshal",KILLED,KILLED,KILLED,KILLED
+keduanya,App.LocalDateAdapter,unmarshal,8,NullReturnValsMutator,replaced return value with null for App/LocalDateAdapter::unmarshal,KILLED,KILLED,KILLED,KILLED
+keduanya,App.LocalTimeAdapter,marshal,12,EmptyObjectReturnValsMutator,"replaced return value with """" for App/LocalTimeAdapter::marshal",KILLED,KILLED,KILLED,KILLED
+keduanya,App.LocalTimeAdapter,unmarshal,8,NullReturnValsMutator,replaced return value with null for App/LocalTimeAdapter::unmarshal,KILLED,KILLED,KILLED,KILLED
+hanya copilot,App.SessionManager,clearSession,41,VoidMethodCallMutator,removed call to javafx/beans/property/ObjectProperty::set,SURVIVED,KILLED,KILLED,KILLED
+hanya copilot,App.SessionManager,currentUserProperty,23,NullReturnValsMutator,replaced return value with null for App/SessionManager::currentUserProperty,NO_COVERAGE,KILLED,KILLED,KILLED
+keduanya,App.SessionManager,getCurrentUser,27,NullReturnValsMutator,replaced return value with null for App/SessionManager::getCurrentUser,KILLED,KILLED,KILLED,KILLED
+hanya copilot,App.SessionManager,getInstance,16,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,SURVIVED,KILLED,KILLED,KILLED
+keduanya,App.SessionManager,getInstance,19,NullReturnValsMutator,replaced return value with null for App/SessionManager::getInstance,KILLED,KILLED,KILLED,KILLED
+keduanya,App.SessionManager,setCurrentUser,31,VoidMethodCallMutator,removed call to javafx/beans/property/ObjectProperty::set,KILLED,KILLED,KILLED,KILLED
+hanya copilot,App.SessionManager,updateCurrentUser,35,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,NO_COVERAGE,KILLED,KILLED,KILLED
+hanya copilot,App.SessionManager,updateCurrentUser,35,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,NO_COVERAGE,KILLED,KILLED,KILLED
+hanya copilot,App.SessionManager,updateCurrentUser,36,VoidMethodCallMutator,removed call to App/SessionManager::setCurrentUser,NO_COVERAGE,KILLED,KILLED,KILLED
+keduanya,App.User,getDateOfBirth,74,EmptyObjectReturnValsMutator,"replaced return value with """" for App/User::getDateOfBirth",KILLED,KILLED,KILLED,KILLED
+keduanya,App.User,getEmail,65,EmptyObjectReturnValsMutator,"replaced return value with """" for App/User::getEmail",KILLED,KILLED,KILLED,KILLED
+keduanya,App.User,getId,59,EmptyObjectReturnValsMutator,"replaced return value with """" for App/User::getId",KILLED,KILLED,KILLED,KILLED
+keduanya,App.User,getPassword,68,EmptyObjectReturnValsMutator,"replaced return value with """" for App/User::getPassword",KILLED,KILLED,KILLED,KILLED
+keduanya,App.User,getPhoneNumber,71,EmptyObjectReturnValsMutator,"replaced return value with """" for App/User::getPhoneNumber",KILLED,KILLED,KILLED,KILLED
+keduanya,App.User,getProfileImagePath,84,EmptyObjectReturnValsMutator,"replaced return value with """" for App/User::getProfileImagePath",KILLED,KILLED,KILLED,KILLED
+keduanya,App.User,getTreatmentType,77,EmptyObjectReturnValsMutator,"replaced return value with """" for App/User::getTreatmentType",KILLED,KILLED,KILLED,KILLED
+keduanya,App.User,getUserData,89,NullReturnValsMutator,replaced return value with null for App/User::getUserData,KILLED,KILLED,KILLED,KILLED
+keduanya,App.User,getUsername,62,EmptyObjectReturnValsMutator,"replaced return value with """" for App/User::getUsername",KILLED,KILLED,KILLED,KILLED
+keduanya,App.User,lambda$getUserData$0,89,NullReturnValsMutator,replaced return value with null for App/User::lambda$getUserData$0,KILLED,KILLED,KILLED,KILLED
+hanya copilot,App.User,lambda$setTreatmentType$0,81,NullReturnValsMutator,replaced return value with null for App/User::lambda$setTreatmentType$0,SURVIVED,KILLED,SURVIVED,KILLED
+keduanya,App.User,setUserData,94,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,KILLED,KILLED,KILLED,KILLED
+keduanya,App.UserData,getCairanRecords,49,EmptyObjectReturnValsMutator,replaced return value with Collections.emptyList for App/UserData::getCairanRecords,KILLED,KILLED,KILLED,KILLED
+keduanya,App.UserData,getDialysisReminders,33,EmptyObjectReturnValsMutator,replaced return value with Collections.emptyList for App/UserData::getDialysisReminders,KILLED,KILLED,KILLED,KILLED
+keduanya,App.UserData,getKegiatanRecords,57,EmptyObjectReturnValsMutator,replaced return value with Collections.emptyList for App/UserData::getKegiatanRecords,KILLED,KILLED,KILLED,KILLED
+keduanya,App.UserData,getLabResults,41,EmptyObjectReturnValsMutator,replaced return value with Collections.emptyList for App/UserData::getLabResults,KILLED,KILLED,KILLED,KILLED
+keduanya,App.UserData,getMedicineReminders,25,EmptyObjectReturnValsMutator,replaced return value with Collections.emptyList for App/UserData::getMedicineReminders,KILLED,KILLED,KILLED,KILLED
+keduanya,App.UserListWrapper,getUsers,17,NullReturnValsMutator,replaced return value with null for App/UserListWrapper::getUsers,KILLED,KILLED,KILLED,KILLED
+hanya copilot,HasilLab.LabResult,copyFrom,75,VoidMethodCallMutator,removed call to HasilLab/LabResult::setJudul,NO_COVERAGE,KILLED,KILLED,KILLED
+hanya copilot,HasilLab.LabResult,copyFrom,76,VoidMethodCallMutator,removed call to HasilLab/LabResult::setTanggal,NO_COVERAGE,KILLED,KILLED,KILLED
+hanya copilot,HasilLab.LabResult,copyFrom,77,VoidMethodCallMutator,removed call to HasilLab/LabResult::setUreum,NO_COVERAGE,KILLED,KILLED,KILLED
+hanya copilot,HasilLab.LabResult,copyFrom,78,VoidMethodCallMutator,removed call to HasilLab/LabResult::setKreatinin,NO_COVERAGE,KILLED,KILLED,KILLED
+hanya copilot,HasilLab.LabResult,copyFrom,79,VoidMethodCallMutator,removed call to HasilLab/LabResult::setAlbumin,NO_COVERAGE,KILLED,KILLED,KILLED
+hanya copilot,HasilLab.LabResult,copyFrom,80,VoidMethodCallMutator,removed call to HasilLab/LabResult::setKalsium,NO_COVERAGE,KILLED,KILLED,KILLED
+hanya copilot,HasilLab.LabResult,copyFrom,81,VoidMethodCallMutator,removed call to HasilLab/LabResult::setHemoglobin,NO_COVERAGE,KILLED,KILLED,KILLED
+hanya copilot,HasilLab.LabResult,copyFrom,82,VoidMethodCallMutator,removed call to HasilLab/LabResult::setVitD,NO_COVERAGE,KILLED,KILLED,KILLED
+hanya copilot,HasilLab.LabResult,copyFrom,83,VoidMethodCallMutator,removed call to HasilLab/LabResult::setPdfPath,NO_COVERAGE,KILLED,KILLED,KILLED
+hanya copilot,HasilLab.LabResult,copyFrom,84,VoidMethodCallMutator,removed call to HasilLab/LabResult::setTanggalInput,NO_COVERAGE,KILLED,KILLED,KILLED
+keduanya,HasilLab.LabResult,getAlbumin,56,PrimitiveReturnsMutator,replaced double return with 0.0d for HasilLab/LabResult::getAlbumin,KILLED,KILLED,KILLED,KILLED
+keduanya,HasilLab.LabResult,getHemoglobin,62,PrimitiveReturnsMutator,replaced double return with 0.0d for HasilLab/LabResult::getHemoglobin,KILLED,KILLED,KILLED,KILLED
+keduanya,HasilLab.LabResult,getJudul,44,EmptyObjectReturnValsMutator,"replaced return value with """" for HasilLab/LabResult::getJudul",KILLED,KILLED,KILLED,KILLED
+keduanya,HasilLab.LabResult,getKalsium,59,PrimitiveReturnsMutator,replaced double return with 0.0d for HasilLab/LabResult::getKalsium,KILLED,KILLED,KILLED,KILLED
+keduanya,HasilLab.LabResult,getKreatinin,53,PrimitiveReturnsMutator,replaced double return with 0.0d for HasilLab/LabResult::getKreatinin,KILLED,KILLED,KILLED,KILLED
+keduanya,HasilLab.LabResult,getPdfPath,68,EmptyObjectReturnValsMutator,"replaced return value with """" for HasilLab/LabResult::getPdfPath",KILLED,KILLED,KILLED,KILLED
+keduanya,HasilLab.LabResult,getTanggal,47,NullReturnValsMutator,replaced return value with null for HasilLab/LabResult::getTanggal,KILLED,KILLED,KILLED,KILLED
+hanya copilot,HasilLab.LabResult,getTanggalInput,71,NullReturnValsMutator,replaced return value with null for HasilLab/LabResult::getTanggalInput,NO_COVERAGE,KILLED,KILLED,KILLED
+keduanya,HasilLab.LabResult,getUreum,50,PrimitiveReturnsMutator,replaced double return with 0.0d for HasilLab/LabResult::getUreum,KILLED,KILLED,KILLED,KILLED
+keduanya,HasilLab.LabResult,getVitD,65,PrimitiveReturnsMutator,replaced double return with 0.0d for HasilLab/LabResult::getVitD,KILLED,KILLED,KILLED,KILLED
+keduanya,Model.CairanRecord,getDate,50,NullReturnValsMutator,replaced return value with null for Model/CairanRecord::getDate,KILLED,KILLED,KILLED,KILLED
+keduanya,Model.CairanRecord,getId,46,NullReturnValsMutator,replaced return value with null for Model/CairanRecord::getId,KILLED,KILLED,KILLED,KILLED
+keduanya,Model.CairanRecord,getSource,54,EmptyObjectReturnValsMutator,"replaced return value with """" for Model/CairanRecord::getSource",KILLED,KILLED,KILLED,KILLED
+keduanya,Model.CairanRecord,getTime,51,NullReturnValsMutator,replaced return value with null for Model/CairanRecord::getTime,KILLED,KILLED,KILLED,KILLED
+keduanya,Model.CairanRecord,getTreatmentType,55,EmptyObjectReturnValsMutator,"replaced return value with """" for Model/CairanRecord::getTreatmentType",KILLED,KILLED,KILLED,KILLED
+keduanya,Model.CairanRecord,getType,52,EmptyObjectReturnValsMutator,"replaced return value with """" for Model/CairanRecord::getType",KILLED,KILLED,KILLED,KILLED
+keduanya,Model.CairanRecord,getUserId,48,EmptyObjectReturnValsMutator,"replaced return value with """" for Model/CairanRecord::getUserId",KILLED,KILLED,KILLED,KILLED
+keduanya,Model.CairanRecord,getVolume,53,PrimitiveReturnsMutator,replaced double return with 0.0d for Model/CairanRecord::getVolume,KILLED,KILLED,KILLED,KILLED
+keduanya,Model.DailyCairanSummary,getDate,26,NullReturnValsMutator,replaced return value with null for Model/DailyCairanSummary::getDate,KILLED,KILLED,KILLED,KILLED
+keduanya,Model.DailyCairanSummary,getSelisih,39,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,KILLED,KILLED,KILLED,KILLED
+keduanya,Model.DailyCairanSummary,getSelisih,40,PrimitiveReturnsMutator,replaced double return with 0.0d for Model/DailyCairanSummary::getSelisih,KILLED,KILLED,KILLED,KILLED
+hanya copilot,Model.DailyCairanSummary,getSelisih,43,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,SURVIVED,KILLED,KILLED,SURVIVED
+keduanya,Model.DailyCairanSummary,getSelisih,43,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,KILLED,KILLED,KILLED,KILLED
+keduanya,Model.DailyCairanSummary,getSelisih,44,ConditionalsBoundaryMutator,changed conditional boundary,KILLED,KILLED,KILLED,KILLED
+keduanya,Model.DailyCairanSummary,getSelisih,44,RemoveConditionalMutator_ORDER_ELSE,removed conditional - replaced comparison check with false,KILLED,KILLED,KILLED,KILLED
+keduanya,Model.DailyCairanSummary,getSelisih,45,MathMutator,Replaced double subtraction with addition,KILLED,KILLED,KILLED,KILLED
+keduanya,Model.DailyCairanSummary,getSelisih,45,PrimitiveReturnsMutator,replaced double return with 0.0d for Model/DailyCairanSummary::getSelisih,KILLED,KILLED,KILLED,KILLED
+keduanya,Model.DailyCairanSummary,getSelisih,47,PrimitiveReturnsMutator,replaced double return with 0.0d for Model/DailyCairanSummary::getSelisih,KILLED,KILLED,KILLED,KILLED
+keduanya,Model.DailyCairanSummary,getSelisih,52,MathMutator,Replaced double subtraction with addition,KILLED,KILLED,KILLED,KILLED
+keduanya,Model.DailyCairanSummary,getSelisih,52,PrimitiveReturnsMutator,replaced double return with 0.0d for Model/DailyCairanSummary::getSelisih,KILLED,KILLED,KILLED,KILLED
+keduanya,Model.DailyCairanSummary,getSelisihFormatted,58,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,KILLED,KILLED,KILLED,KILLED
+keduanya,Model.DailyCairanSummary,getSelisihFormatted,59,EmptyObjectReturnValsMutator,"replaced return value with """" for Model/DailyCairanSummary::getSelisihFormatted",KILLED,KILLED,KILLED,KILLED
+keduanya,Model.DailyCairanSummary,getSelisihFormatted,61,EmptyObjectReturnValsMutator,"replaced return value with """" for Model/DailyCairanSummary::getSelisihFormatted",KILLED,KILLED,KILLED,KILLED
+keduanya,Model.DailyCairanSummary,getTotalKeluar,34,PrimitiveReturnsMutator,replaced double return with 0.0d for Model/DailyCairanSummary::getTotalKeluar,KILLED,KILLED,KILLED,KILLED
+keduanya,Model.DailyCairanSummary,getTotalMasuk,30,PrimitiveReturnsMutator,replaced double return with 0.0d for Model/DailyCairanSummary::getTotalMasuk,KILLED,KILLED,KILLED,KILLED
+keduanya,Model.Kegiatan,getCatatan,116,EmptyObjectReturnValsMutator,"replaced return value with """" for Model/Kegiatan::getCatatan",KILLED,KILLED,KILLED,KILLED
+keduanya,Model.Kegiatan,getDate,76,NullReturnValsMutator,replaced return value with null for Model/Kegiatan::getDate,KILLED,KILLED,KILLED,KILLED
+keduanya,Model.Kegiatan,getDuration,100,NullReturnValsMutator,replaced return value with null for Model/Kegiatan::getDuration,KILLED,KILLED,KILLED,KILLED
+keduanya,Model.Kegiatan,getEndTime,92,NullReturnValsMutator,replaced return value with null for Model/Kegiatan::getEndTime,KILLED,KILLED,KILLED,KILLED
+keduanya,Model.Kegiatan,getFeeling,124,EmptyObjectReturnValsMutator,"replaced return value with """" for Model/Kegiatan::getFeeling",KILLED,KILLED,KILLED,KILLED
+keduanya,Model.Kegiatan,getId,52,EmptyObjectReturnValsMutator,"replaced return value with """" for Model/Kegiatan::getId",KILLED,KILLED,KILLED,KILLED
+keduanya,Model.Kegiatan,getName,68,EmptyObjectReturnValsMutator,"replaced return value with """" for Model/Kegiatan::getName",KILLED,KILLED,KILLED,KILLED
+keduanya,Model.Kegiatan,getNotes,133,EmptyObjectReturnValsMutator,"replaced return value with """" for Model/Kegiatan::getNotes",KILLED,KILLED,KILLED,KILLED
+keduanya,Model.Kegiatan,getStartTime,84,NullReturnValsMutator,replaced return value with null for Model/Kegiatan::getStartTime,KILLED,KILLED,KILLED,KILLED
+keduanya,Model.Kegiatan,getStatus,108,EmptyObjectReturnValsMutator,"replaced return value with """" for Model/Kegiatan::getStatus",KILLED,KILLED,KILLED,KILLED
+keduanya,Model.Kegiatan,getUserId,60,EmptyObjectReturnValsMutator,"replaced return value with """" for Model/Kegiatan::getUserId",KILLED,KILLED,KILLED,KILLED
+keduanya,Model.MedicineReminder,getDose,46,EmptyObjectReturnValsMutator,"replaced return value with """" for Model/MedicineReminder::getDose",KILLED,KILLED,KILLED,KILLED
+keduanya,Model.MedicineReminder,getMedicines,54,EmptyObjectReturnValsMutator,replaced return value with Collections.emptyList for Model/MedicineReminder::getMedicines,KILLED,KILLED,KILLED,KILLED
+keduanya,Model.MedicineReminder,getName,30,EmptyObjectReturnValsMutator,"replaced return value with """" for Model/MedicineReminder::getName",KILLED,KILLED,KILLED,KILLED
+keduanya,Model.MedicineReminder,getTime,38,EmptyObjectReturnValsMutator,"replaced return value with """" for Model/MedicineReminder::getTime",KILLED,KILLED,KILLED,KILLED
+keduanya,Service.FileAuthenticationService,authenticate,14,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,KILLED,KILLED,KILLED,KILLED
+keduanya,Service.FileAuthenticationService,authenticate,14,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,KILLED,KILLED,KILLED,KILLED
+keduanya,Service.FileAuthenticationService,authenticate,15,NullReturnValsMutator,replaced return value with null for Service/FileAuthenticationService::authenticate,KILLED,KILLED,KILLED,KILLED
+hanya copilot,Service.FileAuthenticationService,authenticate,19,VoidMethodCallMutator,removed call to java/io/IOException::printStackTrace,NO_COVERAGE,KILLED,KILLED,NO_COVERAGE
+keduanya,Service.UserProfileService,changePassword,15,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,KILLED,KILLED,KILLED,KILLED
+keduanya,Service.UserProfileService,changePassword,16,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,KILLED,KILLED,KILLED,KILLED
+keduanya,Service.UserProfileService,changePassword,17,VoidMethodCallMutator,removed call to App/User::setPassword,KILLED,KILLED,KILLED,KILLED
+keduanya,Service.UserProfileService,changePassword,18,BooleanFalseReturnValsMutator,replaced boolean return with false for Service/UserProfileService::changePassword,KILLED,KILLED,KILLED,KILLED
+keduanya,Service.UserProfileService,changePassword,21,BooleanTrueReturnValsMutator,replaced boolean return with true for Service/UserProfileService::changePassword,KILLED,KILLED,KILLED,KILLED
+keduanya,Service.UserProfileService,updateUser,11,VoidMethodCallMutator,removed call to Service/UserService::updateUser,KILLED,KILLED,KILLED,KILLED
+hanya copilot,Service.UserService,getInstance,16,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,SURVIVED,KILLED,KILLED,KILLED
+keduanya,Service.UserService,getInstance,19,NullReturnValsMutator,replaced return value with null for Service/UserService::getInstance,KILLED,KILLED,KILLED,KILLED
+keduanya,Service.UserService,registerUser,26,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,KILLED,KILLED,KILLED,KILLED
+keduanya,Service.UserService,registerUser,32,VoidMethodCallMutator,removed call to App/User::setProfileImagePath,KILLED,KILLED,KILLED,KILLED
+keduanya,Service.UserService,registerUser,34,VoidMethodCallMutator,removed call to App/DataStorage::saveUsers,KILLED,KILLED,KILLED,KILLED
+keduanya,Service.UserService,registerUser,35,NullReturnValsMutator,replaced return value with null for Service/UserService::registerUser,KILLED,KILLED,KILLED,KILLED
+tidak ada,Service.UserService,updateUser,39,VoidMethodCallMutator,removed call to java/io/PrintStream::println,SURVIVED,SURVIVED,SURVIVED,SURVIVED
+keduanya,Service.UserService,updateUser,41,ConditionalsBoundaryMutator,changed conditional boundary,KILLED,KILLED,KILLED,KILLED
+keduanya,Service.UserService,updateUser,41,RemoveConditionalMutator_ORDER_ELSE,removed conditional - replaced comparison check with false,KILLED,KILLED,KILLED,KILLED
+keduanya,Service.UserService,updateUser,42,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,KILLED,KILLED,KILLED,KILLED
+keduanya,Service.UserService,updateUser,47,VoidMethodCallMutator,removed call to App/DataStorage::saveUsers,KILLED,KILLED,KILLED,KILLED
+keduanya,Service.UserService,updateUser,48,VoidMethodCallMutator,removed call to App/SessionManager::setCurrentUser,KILLED,KILLED,KILLED,KILLED

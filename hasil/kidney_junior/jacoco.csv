@@ -1,0 +1,17 @@
+GROUP,PACKAGE,CLASS,INSTRUCTION_MISSED,INSTRUCTION_COVERED,BRANCH_MISSED,BRANCH_COVERED,LINE_MISSED,LINE_COVERED,COMPLEXITY_MISSED,COMPLEXITY_COVERED,METHOD_MISSED,METHOD_COVERED
+kidney-buddy,App,DurationAdapter,0,9,0,0,0,3,0,3,0,3
+kidney-buddy,App,SessionManager,17,31,4,2,4,11,4,6,2,5
+kidney-buddy,App,LocalDateAdapter,0,9,0,0,0,3,0,3,0,3
+kidney-buddy,App,UserData,0,63,0,0,0,21,0,11,0,11
+kidney-buddy,App,UserListWrapper,0,10,0,0,0,4,0,3,0,3
+kidney-buddy,App,User,0,205,0,2,0,52,0,25,0,24
+kidney-buddy,App,DataStorage,6,110,0,8,3,27,1,8,1,4
+kidney-buddy,App,LocalTimeAdapter,0,9,0,0,0,3,0,3,0,3
+kidney-buddy,Model,DailyCairanSummary,0,93,0,10,0,26,0,12,0,7
+kidney-buddy,Model,Kegiatan,20,89,0,0,10,35,5,19,5,19
+kidney-buddy,Model,MedicineReminder,0,58,0,0,0,21,0,10,0,10
+kidney-buddy,Model,CairanRecord,0,85,0,0,0,28,0,17,0,17
+kidney-buddy,HasilLab,LabResult,84,63,0,0,22,23,12,11,12,11
+kidney-buddy,Service,UserProfileService,0,23,0,4,0,8,0,5,0,3
+kidney-buddy,Service,FileAuthenticationService,3,31,0,6,2,8,0,5,0,2
+kidney-buddy,Service,UserService,0,88,0,10,0,22,0,8,0,3

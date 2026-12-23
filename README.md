@@ -24,9 +24,9 @@ Data di atas dipakai untuk naskah artikel. Folder berikut ditambahkan untuk tuga
 |---|---|
 | `petclinic_int_run1`–`run3` | Test integrasi hasil Copilot untuk spring-petclinic-rest, dengan `prompt/prompt-petclinic-integrasi.md` |
 | `kidney_run1`–`run3`, `praventa_run1`–`run3` | Unit test hasil Copilot untuk dua proyek mahasiswa, dengan `prompt/prompt-mahasiswa.md` |
-| `praventa_junior` | Unit test yang ditulis junior developer untuk Praventa (identitas dianonimkan) |
+| `kidney_junior`, `praventa_junior` | Unit test yang ditulis junior developer, satu peserta per proyek. Identitas dianonimkan: nama peserta yang muncul sebagai data test pada `kidney_junior` diganti menjadi `peserta`. |
 
-`_analisis/analisis_mahasiswa.py` membandingkan junior developer dengan Copilot. Kode sumber kedua proyek mahasiswa tidak disertakan.
+`_analisis/analisis_mahasiswa.py` membandingkan junior developer dengan Copilot. Untuk Kidney Buddy, naskah tugas akhir memakai hasil `_analisis/kidney_14kelas_*.csv` dari `analisis_kidney_14kelas.py`, yaitu tanpa LabResult dan SessionManager karena keduanya tidak ditugaskan kepada peserta. Berkas `kidney_*.csv` lainnya memuat seluruh 16 kelas. Kode sumber kedua proyek mahasiswa tidak disertakan.
 
 ## Isi repositori
 
