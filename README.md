@@ -28,6 +28,8 @@ Data di atas dipakai untuk naskah artikel. Folder berikut ditambahkan untuk tuga
 
 `_analisis/analisis_mahasiswa.py` membandingkan junior developer dengan Copilot. Untuk Kidney Buddy, naskah tugas akhir memakai hasil `_analisis/kidney_14kelas_*.csv` dari `analisis_kidney_14kelas.py`, yaitu tanpa LabResult dan SessionManager karena keduanya tidak ditugaskan kepada peserta. Berkas `kidney_*.csv` lainnya memuat seluruh 16 kelas. Kode sumber kedua proyek mahasiswa tidak disertakan.
 
+Untuk petclinic, tugas akhir menganalisis `petclinic_int_run1`–`run3`. Tiga run sebelumnya dengan prompt umum (`petclinic_run1`–`run3`, 15–16 Desember 2026) tidak dianalisis di tugas akhir karena hasilnya masih mencampur unit test dan test integrasi.
+
 ## Isi repositori
 
 | Berkas / folder | Isi |
@@ -35,7 +37,6 @@ Data di atas dipakai untuk naskah artikel. Folder berikut ditambahkan untuk tuga
 | `prompt/prompt-v2.md` | Prompt lengkap yang diberikan ke Copilot. Isinya sama persis untuk kedua proyek dan keenam run. |
 | `pom/` | `pom.xml` pengukuran (`pom-petclinic.xml`, `pom-thealgorithms.xml`). Satu proyek memakai satu pom yang sama untuk semua sumber test. Isinya JaCoCo 0.8.16, PIT 1.22.1 + pitest-junit5-plugin 1.2.3 (mutator DEFAULTS), dan pengecualian tag `suspected-bug` di Surefire dan PIT. |
 | `ukur.ps1` | Skrip PowerShell untuk mengukur satu test suite: `mvn clean test` (JaCoCo, Surefire), lalu `mvn clean test-compile org.pitest:pitest-maven:mutationCoverage` (PIT). Skrip ini juga menyalin hasil dan mencatat lingkungan uji. |
-| `PROTOKOL.md` | Protokol eksperimen: urutan run, aturan selama agen bekerja, dan cara mengukur. |
 | `log-run.csv` | Catatan setiap run Copilot: tanggal, jam mulai dan selesai, model, versi VS Code dan Copilot Chat, jumlah dorongan, alasan berhenti, dan pengamatan peneliti. Disimpan dengan encoding Windows-1252. |
 | `chat/<proyek>_run<n>/` | Ekspor sesi chat Copilot (`chat.json`) dan screenshot pemilih model atau laporan agen untuk setiap run. Dari berkas ini diperoleh durasi, kredit, token, dan daftar perintah agen. |
 | `hasil/<label>/` | Hasil pengukuran setiap sumber test (lihat di bawah). |
@@ -62,8 +63,6 @@ Data di atas dipakai untuk naskah artikel. Folder berikut ditambahkan untuk tuga
 | `petclinic_run1`–`run3`, `algo_run1`–`run3` | Test hasil Copilot, run 1 sampai 3 |
 | `petclinic_lama`, `algo_lama` | Test Copilot dari percobaan awal dengan prompt yang berbeda. Diukur ulang dengan pom yang sama, tetapi tidak dipakai dalam analisis naskah. |
 | `petclinic_run1_gagal`, `algo_run1_gagal` | Percobaan pengukuran pertama yang gagal. Pada petclinic, PIT gagal compile karena build inkremental. Pada algo, pengukuran terputus di tengah PIT sehingga hasilnya tidak lengkap (tanpa `mutations.xml` dan `meta.json`). Run yang sama kemudian diukur ulang dan hasilnya ada di `petclinic_run1` dan `algo_run1`. Folder ini disimpan hanya sebagai catatan. |
-
-Pada `hasil/algo_run1/src-test/` terdapat subfolder `test/` yang merupakan salinan ganda dari pengukuran ulang. Skrip analisis mengabaikan folder ini.
 
 ## Lingkungan uji
 
